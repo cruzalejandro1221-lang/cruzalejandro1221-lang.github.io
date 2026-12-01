@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex,nofollow">
+<meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="theme-color" content="#5c0c1b">
 <meta name="apple-mobile-web-app-title" content="Nuestra Navidad">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
@@ -394,7 +395,7 @@ function wrapped(n,d){
   let player=null,ready=false,cur=-1,song=-1,idTry=0,t0=0,elapsed=0,dur=0,paused=true,raf=0,started=false,fadeT=0,closed=false,checkT=0;
   q('.wr-x').onclick=closeW;
   loadYT().then(ok=>{if(!ok||closed)return;const s0=SG[0];
-    player=new YT.Player('ytp',{host:'https://www.youtube-nocookie.com',videoId:s0.ids[0],playerVars:{playsinline:1,controls:0,rel:0,modestbranding:1,disablekb:1,start:s0.start},
+    player=new YT.Player('ytp',{videoId:s0.ids[0],playerVars:{playsinline:1,controls:0,rel:0,modestbranding:1,disablekb:1,start:s0.start,origin:location.origin,widget_referrer:location.href},
       events:{onReady:()=>{ready=true},onError:onErr,onStateChange:e=>{if(e.data===1)q('#nptap').classList.remove('on')}}})});
   function onErr(){if(song<0)return;const s=SG[song];idTry++;if(idTry<s.ids.length){player.loadVideoById({videoId:s.ids[idTry],startSeconds:s.start})}}
   function playSong(i){if(i===song)return;song=i;idTry=0;const s=SG[i];q('#npt').textContent=s.title;q('#npa').textContent=s.artist;np.classList.add('on');
