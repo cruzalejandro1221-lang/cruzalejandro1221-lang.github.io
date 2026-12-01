@@ -242,6 +242,8 @@ body.wr-open .wrap,body.wr-open #snow{visibility:hidden}
 .wr.go .wr-pp{display:block}
 .spw{position:relative;z-index:6;margin:0 12px calc(12px + env(safe-area-inset-bottom));height:80px;border-radius:12px;display:none;flex:none}
 .spw.on{display:block}
+.spw{transition:transform .6s cubic-bezier(.2,.8,.2,1),opacity .6s}
+.spw.hid{opacity:0;pointer-events:none;transform:translateY(130%)}
 .spw iframe{display:block;width:100%;height:80px;border:0;border-radius:12px}
 .sp-hint{position:absolute;left:50%;bottom:calc(100% + 8px);transform:translateX(-50%);background:#fff;color:#111;font:700 14px Quicksand,sans-serif;padding:8px 14px;border-radius:999px;white-space:nowrap;box-shadow:0 6px 16px rgba(0,0,0,.3);display:none;animation:bob 1s ease-in-out infinite}
 .sp-hint.on{display:block}
@@ -254,7 +256,9 @@ body.wr-open .wrap,body.wr-open #snow{visibility:hidden}
 @keyframes mq{to{transform:translateX(-50%)}}
 .wr-deco{position:absolute;inset:0;z-index:2;pointer-events:none}
 .stk{position:absolute;aspect-ratio:1;animation:float 6s ease-in-out infinite;will-change:transform;filter:drop-shadow(0 3px 4px rgba(0,0,0,.18))}
-.note{position:absolute;width:72px;height:72px;border:0;border-radius:50%;background:#fff;font-size:34px;cursor:pointer;box-shadow:0 10px 24px rgba(0,0,0,.3);animation:float 3s ease-in-out infinite;z-index:6}
+.note{position:absolute;width:104px;height:104px;border:0;border-radius:50%;background:radial-gradient(circle at 34% 28%,#fff 0 18%,#ffe9a8 45%,#f5b53a 100%);font-size:48px;cursor:pointer;box-shadow:0 0 0 7px rgba(255,255,255,.45),0 0 34px 10px rgba(255,214,110,.85),0 12px 24px rgba(0,0,0,.3);animation:float 3.4s ease-in-out infinite;z-index:6;-webkit-tap-highlight-color:transparent}
+.note::after{content:"";position:absolute;inset:-10px;border-radius:50%;border:4px solid #fff;animation:rip 1.3s ease-out infinite;pointer-events:none}
+.note::before{content:"¡tócame!";position:absolute;left:50%;top:calc(100% + 10px);transform:translateX(-50%);font:800 13px Poppins,sans-serif;color:#fff;background:rgba(0,0,0,.35);padding:3px 10px;border-radius:999px;white-space:nowrap}
 .note.got{animation:gotit .5s forwards}
 @keyframes gotit{to{transform:scale(1.8);opacity:0}}
 .wcount{font:900 32px Poppins,sans-serif;margin:14px 0 0}
@@ -499,19 +503,19 @@ function wrapped(n,d){
   function armHint(){clearTimeout(hintT);hintT=setTimeout(()=>{if(!playing&&!paused&&!closed)hint.classList.add('on')},3500)}
   /* sound check */
   q('#wgo').onclick=soundCheck;
-  function soundCheck(){spw.classList.add('on');el.dataset.th='lilac';
+  function soundCheck(){spw.classList.add('on','hid');el.dataset.th='lilac';
     const urls=[784,988,1175].map(bellURL),aud=urls.map(u=>{const a=new Audio(u);a.preload='auto';return a});
     main.className='wr-main';void main.offsetWidth;
     main.innerHTML=`<p class="wk">Prueba de sonido 🎧</p><h2 class="wbig">Sube el volumen 🔊</h2><p class="wt">Atrapa las 3 notitas que flotan para probar el sonido</p><p class="wcount" id="wcnt">0 / 3</p>`;main.classList.add('in');
     const fx=q('.wr-fx');fx.style.pointerEvents='auto';fx.style.zIndex=5;let got=0;
-    fx.innerHTML=[['12%','18%'],['70%','30%'],['30%','62%']].map((p,i)=>`<button class="note" style="left:${p[0]};top:${p[1]};animation-delay:-${i*1.1}s" aria-label="Notita ${i+1}">${['🎵','🔔','🎶'][i]}</button>`).join('');
+    fx.innerHTML=[['8%','13%'],['62%','15%'],['36%','66%']].map((p,i)=>`<button class="note" style="left:${p[0]};top:${p[1]};animation-delay:-${i*1.1}s" aria-label="Notita ${i+1}">${['🎵','🔔','🎶'][i]}</button>`).join('');
     fx.querySelectorAll('.note').forEach((b,i)=>b.onclick=ev=>{ev.stopPropagation();const a=aud[i];try{a.currentTime=0;a.play().catch(()=>{})}catch(e){}b.classList.add('got');b.disabled=true;got++;q('#wcnt').textContent=got+' / 3';if(got===3)setTimeout(ask,700)});
     function ask(){fx.innerHTML='';fx.style.pointerEvents='none';fx.style.zIndex='';main.className='wr-main';void main.offsetWidth;
-      main.innerHTML=`<p class="wk">¿Escuchaste las campanitas? 🔔</p><h2 class="wbig">¿Todo listo?</h2><p class="wt">Abajo ya está esperando tu primera canción 🎶</p><div class="wbtns"><button class="wbtn" id="wyes">¡Sí! Dale play ▶</button><button class="wbtn alt" id="wno">No escuché 😢</button></div>`;main.classList.add('in');
+      main.innerHTML=`<p class="wk">¿Escuchaste las campanitas? 🔔</p><h2 class="wbig">¿Todo listo?</h2><p class="wt">Tu primera canción ya está lista 🎶</p><div class="wbtns"><button class="wbtn" id="wyes">¡Sí! Dale play ▶</button><button class="wbtn alt" id="wno">No escuché 😢</button></div>`;main.classList.add('in');
       q('#wyes').onclick=start;
       q('#wno').onclick=()=>{main.className='wr-main';void main.offsetWidth;main.innerHTML=`<p class="wk">Probemos algo 🛠️</p><h2 class="wbig">Revisa esto</h2><p class="wt">• Sube el volumen con los botones del costado<br>• En iPhone, quita el modo silencio (el switch del costado)<br>• Si tienes audífonos Bluetooth, revisa que estén conectados</p><div class="wbtns"><button class="wbtn" id="wre">Probar de nuevo 🔁</button></div>`;main.classList.add('in');q('#wre').onclick=soundCheck}}
   }
-  function start(){if(started)return;started=true;el.classList.add('go');markOpened(n);song=0;if(C){try{C.play()}catch(e){}}else{pend=true}armHint();go(0)}
+  function start(){if(started)return;started=true;el.classList.add('go');spw.classList.remove('hid');markOpened(n);song=0;if(C){try{C.play()}catch(e){}}else{pend=true}armHint();go(0)}
   function go(i){if(i<0)i=0;if(i>=S.length)return;cur=i;const s=S[i];el.dataset.th=s.th;el.classList.toggle('fin',!!s.final);
     bars.forEach((b,k)=>b.style.transform=`scaleX(${k<i?1:0})`);
     main.className='wr-main';void main.offsetWidth;
