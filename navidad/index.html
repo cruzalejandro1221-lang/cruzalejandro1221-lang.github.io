@@ -704,13 +704,14 @@ function picnic(n,d){
       const isWhen=step===S.length,s=S[step],g=(s&&s.g)||'tiles';
       const have=s?st.sel[s.id].length:0,full=s&&have>=s.max&&g!=='tiles';
       mb.innerHTML=`<div class="gm"><div class="gm-top"><span class="sc" id="sc">✨ ${st.score||0}</span><div class="lv">${S.map((x,k)=>`<i class="${k<step?'ok':''}${k===step?' on':''}">${k<step?'⭐':x.ic}</i>`).join('')}<i class="${isWhen?'on':''}">📅</i></div><small>NIVEL ${step+1} DE ${steps}</small><h2>${isWhen?'¿Cuándo?':esc(s.t)}</h2><p>${isWhen?'Elige cuándo lo canjeas (o escríbelo)':esc(s.h)+' · '+HINT[g]}</p></div>
-        <div class="gm-body"><div class="splash"><small>NIVEL ${step+1}</small><b>${isWhen?'📅 ¿Cuándo?':esc(s.ic+' '+s.t)}</b></div><p class="react" id="rx"></p>${isWhen?`<div class="wchips">${W.map((w,i)=>`<button class="tile2 wide${st.when===w?' sel':''}" data-w="${i}"><span class="em">${esc(w.split(' ')[0])}</span><span>${esc(w.split(' ').slice(1).join(' '))}</span></button>`).join('')}</div><input class="gm-in" id="pkw" placeholder="O escríbelo aquí ✍️" maxlength="80" value="${esc(W.includes(st.when)?'':st.when||'')}">`
-        :`<div class="arena" id="ar" data-g="${g}"></div>${have&&g!=='tiles'?'<button class="rs" id="rs" type="button">↺ Cambiar / reiniciar nivel</button>':''}`}</div>
+        <div class="gm-body"><div class="splash"><small>NIVEL ${step+1}</small><b>${isWhen?'📅 ¿Cuándo?':esc(s.ic+' '+s.t)}</b></div><p class="react" id="rx"></p>${isWhen?`<div class="wchips">${W.map((w,i)=>`<button class="tile2 wide${st.when===w?' sel':''}" data-w="${i}"><span class="em">${esc(w.split(' ')[0])}</span><span>${esc(w.split(' ').slice(1).join(' '))}</span></button>`).join('')}</div><input class="gm-in" id="pkw" placeholder="O escríbelo aquí ✍️" maxlength="80" value="${esc(W.includes(st.when)?'':st.when||'')}"><button class="rs" id="rs" type="button">↺ Reiniciar este nivel</button>`
+        :`<div class="arena" id="ar" data-g="${g}"></div><button class="rs" id="rs" type="button">↺ Reiniciar este nivel</button>`}</div>
         <div class="bk">${step>0?'<button class="back" id="bkb" aria-label="Atrás">‹</button>':''}<div class="bk-b" id="bsk"><div class="in">${allSel().map(esc).join('')}</div><div class="bs">🧺</div></div><div class="bk-t"><b>${allSel().length} cositas</b><span id="bkm"></span></div><button class="btn" id="nx">${isWhen?'¡Listo! 🎉':'Siguiente ➜'}</button></div></div>`;
       modal.scrollTop=0;upd();
       if($('#bkb'))$('#bkb').onclick=()=>{step--;render()};
       $('#nx').onclick=()=>{if(isWhen){st.done=true;save();finale()}else{step++;render()}};
       if(isWhen){
+        $('#rs').onclick=()=>{st.when='';save();render()};
         mb.querySelectorAll('[data-w]').forEach(b=>b.onclick=()=>{st.when=W[+b.dataset.w];$('#pkw').value='';mb.querySelectorAll('[data-w]').forEach(x=>x.classList.toggle('sel',x===b));snd();save();upd()});
         $('#pkw').oninput=e=>{st.when=e.target.value.trim();mb.querySelectorAll('[data-w]').forEach(x=>x.classList.remove('sel'));save();upd()};
         return}
