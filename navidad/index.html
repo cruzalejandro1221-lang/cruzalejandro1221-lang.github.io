@@ -601,7 +601,7 @@ $('#grid').addEventListener('click',e=>{
   const b=e.target.closest('.tile');if(!b)return;const n=+b.dataset.n;
   if(!isOpen(n)){b.classList.remove('shake');void b.offsetWidth;b.classList.add('shake');const k=daysUntil(n);
     const a=atOf(n),ah=a?` a las ${fmtAt(a)}`:'';
-    if(a){cdModal(n);return}
+    if(a&&k===0){cdModal(n);return}
     toast(k===0?`Shhh… se abre hoy${ah}. Faltan ${fmtLeft(minsTo(a))} ⏰`:k===1?`Shhh… esta se abre mañana, ${n} de diciembre${ah} 🤫`:`Shhh… esta se abre el ${n} de diciembre${ah}. Faltan ${k} días 🤫`);return}
   openDay(n);
 });
@@ -615,7 +615,7 @@ function cdTick(){
   const b=$('#cdb'),n=nextTimed();
   if(cdN!==null&&n!==cdN){render();if(!modal.classList.contains('on'))toast('¡Ya se abrió la ventanita '+cdN+'! 🎁')}
   cdN=n;
-  if(n===null){b.hidden=true}else{b.hidden=false;b.innerHTML=`⏰ Faltan para abrir la ventanita ${n} (${fmtAt(atOf(n))})<b>${fmtMs(msTo(n))}</b>`}
+  b.hidden=true;
   const m=$('#cdm');if(m){if(msTo(+m.dataset.n)<=0){close();render();toast('¡Ya se abrió! Toca el '+m.dataset.n+' 🎁')}else $('#cdbig').textContent=fmtMs(msTo(+m.dataset.n))}
 }
 function cdModal(n){show(`<div class="cdm" id="cdm" data-n="${n}"><h2>🔒 TODAVÍA NO…</h2><p>La ventanita ${n} se abre el ${n} de diciembre a las ${fmtAt(atOf(n))}</p><div class="big" id="cdbig">${fmtMs(msTo(n))}</div><small>Algo sospechoso te espera… 😈<br>Vuelve cuando el reloj llegue a cero.</small></div>`)}
