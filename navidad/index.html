@@ -438,6 +438,12 @@ body.wr-open .wrap,body.wr-open #snow{visibility:hidden}
 .seal2 circle{fill:none;stroke-width:6}.seal2 .bgc{stroke:#3a0f1a}.seal2 .pg{stroke:#f5cf5a;stroke-linecap:round}
 .seal2.hl{box-shadow:0 0 50px rgba(245,207,90,.7)}.seal2.no{animation:shake .4s}
 #mhint{font:700 14.5px/1.4 Quicksand,sans-serif;color:#ffd1d8;margin:0;min-height:42px}
+.cdb{margin:10px auto 0;width:max-content;max-width:94%;padding:10px 18px;border-radius:16px;background:linear-gradient(135deg,#3a0a16,#1c050b);border:1px solid #c8102e;color:#ffd1d8;font:700 13px Quicksand,sans-serif;text-align:center;box-shadow:0 0 22px rgba(200,16,46,.35)}
+.cdb b{display:block;margin-top:3px;font:900 24px "Courier New",monospace;letter-spacing:.05em;color:#f5cf5a}
+.cdm{width:min(92vw,400px);margin:30px auto 0;padding:30px 20px;border-radius:22px;text-align:center;color:#ffd1d8;background:#0b0508;border:2px solid #4a0d1c;box-shadow:0 0 40px rgba(200,16,46,.4);font:700 16px Quicksand,sans-serif}
+.cdm h2{font:900 20px Cinzel,serif;color:#ff4d63;margin:0 0 6px}
+.cdm .big{font:900 44px "Courier New",monospace;color:#f5cf5a;margin:16px 0;letter-spacing:.04em;text-shadow:0 0 18px rgba(245,207,90,.5)}
+.cdm small{display:block;font:600 14px/1.4 Quicksand,sans-serif;color:#b87b86}
 @media(prefers-reduced-motion:reduce){*{animation-duration:.01s!important;transition-duration:.01s!important}}
 </style>
 </head>
@@ -539,6 +545,7 @@ body.wr-open .wrap,body.wr-open #snow{visibility:hidden}
    </svg>
   </div>
   <div class="status" id="status"></div>
+  <div class="cdb" id="cdb" hidden></div>
  </header>
  <main class="grid" id="grid" aria-label="Ventanitas del calendario"></main>
  <footer>Hecho con todo mi amor por tu amochito · Diciembre 2026</footer>
@@ -594,10 +601,26 @@ $('#grid').addEventListener('click',e=>{
   const b=e.target.closest('.tile');if(!b)return;const n=+b.dataset.n;
   if(!isOpen(n)){b.classList.remove('shake');void b.offsetWidth;b.classList.add('shake');const k=daysUntil(n);
     const a=atOf(n),ah=a?` a las ${fmtAt(a)}`:'';
+    if(a){cdModal(n);return}
     toast(k===0?`Shhh… se abre hoy${ah}. Faltan ${fmtLeft(minsTo(a))} ⏰`:k===1?`Shhh… esta se abre mañana, ${n} de diciembre${ah} 🤫`:`Shhh… esta se abre el ${n} de diciembre${ah}. Faltan ${k} días 🤫`);return}
   openDay(n);
 });
 const modal=$('#modal'),mb=$('#mbody');
+/* ---- cuenta regresiva de ventanitas con hora ---- */
+const msTo=n=>Date.parse(`${iso(n)}T${atOf(n)}:00-05:00`)-Date.now();
+function fmtMs(ms){const s=Math.max(0,Math.floor(ms/1000)),d=Math.floor(s/86400),h=Math.floor(s%86400/3600),m=Math.floor(s%3600/60),x=s%60,p=v=>String(v).padStart(2,'0');return (d?d+' d ':'')+`${p(h)}:${p(m)}:${p(x)}`}
+function nextTimed(){if(preview)return null;for(let n=1;n<=25;n++){if(atOf(n)&&msTo(n)>0&&!isOpen(n))return n}return null}
+let cdN=null;
+function cdTick(){
+  const b=$('#cdb'),n=nextTimed();
+  if(cdN!==null&&n!==cdN){render();if(!modal.classList.contains('on'))toast('¡Ya se abrió la ventanita '+cdN+'! 🎁')}
+  cdN=n;
+  if(n===null){b.hidden=true}else{b.hidden=false;b.innerHTML=`⏰ Faltan para abrir la ventanita ${n} (${fmtAt(atOf(n))})<b>${fmtMs(msTo(n))}</b>`}
+  const m=$('#cdm');if(m){if(msTo(+m.dataset.n)<=0){close();render();toast('¡Ya se abrió! Toca el '+m.dataset.n+' 🎁')}else $('#cdbig').textContent=fmtMs(msTo(+m.dataset.n))}
+}
+function cdModal(n){show(`<div class="cdm" id="cdm" data-n="${n}"><h2>🔒 TODAVÍA NO…</h2><p>La ventanita ${n} se abre el ${n} de diciembre a las ${fmtAt(atOf(n))}</p><div class="big" id="cdbig">${fmtMs(msTo(n))}</div><small>Algo sospechoso te espera… 😈<br>Vuelve cuando el reloj llegue a cero.</small></div>`)}
+setInterval(cdTick,1000);
+
 setInterval(()=>{if(!modal.classList.contains('on'))render()},30000);document.addEventListener('visibilitychange',()=>{if(!document.hidden&&!modal.classList.contains('on'))render()});
 function close(){modal.classList.remove('on');mb.innerHTML='';document.body.style.overflow=''}
 $('#close').onclick=close;
@@ -1022,6 +1045,7 @@ sizeSnow();addEventListener('resize',sizeSnow);
 const bulbs=$('#bulbs');bulbs.innerHTML=Array.from({length:15},(_,i)=>{const x=14+i*28,y=22+Math.abs(Math.sin(x/105*Math.PI))*13+8;return `<circle cx="${x}" cy="${y}" r="5" fill="${['#f5cf5a','#ff5a6e','#7be0a8','#f6c4cf'][i%4]}"><animate attributeName="opacity" values="1;.35;1" dur="${1.4+i%3*.5}s" repeatCount="indefinite"/></circle>`}).join('');
 if(!matchMedia('(prefers-reduced-motion: reduce)').matches){(function loop(){if(document.body.classList.contains('wr-open')||document.hidden){requestAnimationFrame(loop);return}sx.clearRect(0,0,sv.width,sv.height);sx.fillStyle='rgba(255,255,255,.85)';for(const f of fl){f.y+=f.s;f.w+=.01;f.x+=Math.sin(f.w)*.4;if(f.y>sv.height){f.y=-5;f.x=Math.random()*sv.width}sx.beginPath();sx.arc(f.x,f.y,f.r,0,7);sx.fill()}requestAnimationFrame(loop)})()}
 }
+cdTick();
 </script>
 </body>
 </html>
