@@ -99,6 +99,7 @@ EXCLUDE_TITLE = re.compile(
     r"mercaderista|impulsador|televent|call center|operari|chofer|conductor|tecnico|"
     r"practicante|practicas|trainee|intern\b|internship|becari|jefe|gerente|manager|director|"
     r"head\b|subgerente|supervisor|lider de|team lead|rrhh|recursos humanos|people|talento|"
+    r"compensacion|remuneracion|planilla|nomina|payroll|beneficios sociales|"
     r"reclutamiento|seleccion de personal|legal|abogado|desarrollador|developer|programador|"
     r"ingeniero de software|soporte|help ?desk|mantenimiento|produccion|logistic|transporte|"
     r"despacho|inventario|distribucion fisica|mina\b|geolog|metalurg|perforaci|voladura|"

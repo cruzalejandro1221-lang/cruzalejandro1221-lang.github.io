@@ -106,7 +106,7 @@ def get(s: requests.Session, url: str, tries: int = 3, **kw) -> requests.Respons
             pause(2, 4)
             continue
         if r.status_code == 429 or r.status_code >= 500:
-            wait = 6 * (i + 1)
+            wait = 5 + 4 * i
             log(f"  HTTP {r.status_code}, espero {wait}s")
             time.sleep(wait)
             continue
@@ -126,11 +126,15 @@ def blocked(r: requests.Response | None) -> bool:
 # ------------------------------------------------------------------ LinkedIn
 def scrape_linkedin(known: dict) -> tuple[list[dict], dict]:
     s = session()
+    deadline = time.time() + (150 if QUICK else 420)   # LinkedIn limita: no esperar de más
     out: dict[str, dict] = {}
     st = {"ok": False, "count": 0, "error": None, "requests": 0}
     queries = [(q, 2) for q in CORE_QUERIES] + [(f"analista {c}", 1) for c in COMPANY_QUERIES]
     fails = 0
     for q, pages in queries:
+        if time.time() > deadline:
+            log("  LinkedIn: se acabó el tiempo, sigo con lo encontrado")
+            break
         for p in range(pages):
             url = "https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?" + urlencode(
                 {"keywords": q, "geoId": LINKEDIN_PERU_GEO, "f_TPR": "r604800", "start": p * 10})
@@ -177,7 +181,7 @@ def scrape_linkedin(known: dict) -> tuple[list[dict], dict]:
             j["mod"] = prev.get("mod", "")
             j["seniority"] = prev.get("seniority", "")
             continue
-        if details >= (40 if QUICK else 140):
+        if details >= (25 if QUICK else 140) or time.time() > deadline:
             continue
         r = get(s, f"https://www.linkedin.com/jobs-guest/jobs/api/jobPosting/{jid}", tries=2)
         details += 1
