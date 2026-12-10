@@ -522,7 +522,7 @@ def assemble(raws, sources, known, feedback, weights):
 
     # conservar avisos recientes que esta corrida no vio (p.ej. si una bolsa falló)
     for jid, old in known.items():
-        if jid in seen_ids:
+        if jid in seen_ids or not R.title_ok(old.get("title", ""))[0]:
             continue
         src_ok = sources.get(old.get("src"), {}).get("ok")
         last = R.age_days(old.get("last_seen"), NOW) or 0
