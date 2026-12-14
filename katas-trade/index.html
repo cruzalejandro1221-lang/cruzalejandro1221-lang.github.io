@@ -54,6 +54,8 @@ header.top{position:sticky;top:0;z-index:30;background:#fffafaee;backdrop-filter
 .hero h1{font:400 clamp(40px,5.2vw,70px)/1.0 var(--serif);letter-spacing:-.03em;margin:14px 0 16px}
 .hero h1 em{font-style:italic;color:var(--wine2)}
 .hero p{max-width:440px;color:#5d4a51;margin:0 0 24px;font-size:16px}
+.hero p.from{margin:0 0 10px;font-size:15px;color:var(--wine2)}.hero p.from b{font:600 clamp(30px,3.4vw,42px)/1 var(--serif);color:var(--wine);margin-left:4px}
+.stage.gift img{object-position:center}
 .hero .cta{display:flex;gap:10px;flex-wrap:wrap}
 .trust{display:flex;gap:18px;flex-wrap:wrap;margin-top:26px;font-size:13px;color:#5d4a51}
 .trust span{display:flex;align-items:center;gap:6px}
@@ -262,13 +264,14 @@ body:has(dialog[open]){overflow:hidden}
 </header>
 
 <main class="wrap">
- <section class="hero" aria-label="Pijamas destacadas">
+ <section class="hero" aria-label="Opciones de regalo">
   <div class="hero-copy">
-   <div class="eyebrow">Temporada de pijamas</div>
-   <h1>Satín que se siente <em>como regalo.</em></h1>
-   <p>Pijamas Victoria’s Secret originales en sets cortos, largos y batas. Elige tu diseño y te cotizamos por WhatsApp en minutos.</p>
-   <div class="cta"><a class="btn btn-wine" href="#catalogo" data-go="Pijamas">Ver pijamas</a><a class="btn btn-ghost" href="#catalogo" data-go="Todo">Todo el catálogo</a></div>
-   <div class="trust"><span><svg><use href="#i-check"/></svg>Originales con etiqueta</span><span><svg><use href="#i-plane"/></svg>Traídos de EE.UU.</span><span><svg><use href="#i-tag"/></svg>Mejor precio que en tienda</span></div>
+   <div class="eyebrow">Regalos de Navidad 🎁</div>
+   <h1>En Kata’s Trade tenemos <em>opciones de regalo.</em></h1>
+   <p class="from"><span>Desde</span> <b>S/79</b></p>
+   <p>Sets de perfume, pijamas, billeteras y más, todo original y listo para regalar. Consulta el precio por WhatsApp.</p>
+   <div class="cta"><a class="btn btn-wine" data-wa-gift href="#">Consultar precio</a><a class="btn btn-ghost" href="#catalogo" data-go="Todo">Ver catálogo</a></div>
+   <div class="trust"><span><svg><use href="#i-check"/></svg>Originales con etiqueta</span><span><svg><use href="#i-plane"/></svg>Traídos de EE.UU.</span><span><svg><use href="#i-tag"/></svg>Listos para regalar</span></div>
   </div>
   <div class="stage" id="stage"><div class="dots" id="dots"></div></div>
  </section>
@@ -461,10 +464,14 @@ $$('[data-go]').forEach(a=>a.addEventListener('click',()=>pick(a.dataset.go)));
 $$('[data-wa]').forEach(a=>a.href=wa('¡Hola Kata’s Trade! 👋 Vi su catálogo y quisiera hacer una consulta.'));
 const setHH=()=>document.documentElement.style.setProperty('--hh',$('header.top').offsetHeight+'px');setHH();addEventListener('resize',setHH);
 new IntersectionObserver(([e])=>$('#catbar').classList.toggle('stuck',e.intersectionRatio<1),{threshold:[1],rootMargin:'-'+($('header.top').offsetHeight+1)+'px 0px 0px 0px'}).observe($('#catbar'));
-// hero rotator (pijamas)
-(function(){const H=P.filter(p=>p.c==='Pijamas'&&p.slides.some(s=>s[1]==='uso')).sort((a,b)=>b.star-a.star).slice(0,7);const st=$('#stage'),dots=$('#dots');let k=0,t;
- H.forEach((p,i)=>{const s=p.slides.find(s=>s[1]==='uso');const d=el('div','sl'+(i?'':' on'));const im=el('img');im.src=IMG(s[0]);im.alt=`${p.n} · ${p.v}`;if(i)im.loading='lazy';const c=el('div','cap');const tx=el('div');tx.append(el('b',null,p.n),el('small',null,p.v));c.append(tx,el('span','go','Ver diseño →'));d.append(im,c);d.onclick=()=>openP(p,d);st.insertBefore(d,dots);
-  const b=el('button');b.setAttribute('aria-label','Diseño '+(i+1));b.onclick=()=>{show(i);restart()};dots.append(b)});
+// hero rotator (regalos)
+(function(){const G=[{"f": "g_2afc7caf.webp", "n": "Set de minis Sephora Favorites", "v": "11 perfumes mini en caja", "go": null}, {"f": "g_927c6a09.webp", "n": "Pijamas de satín Victoria’s Secret", "v": "Con bolsa VS de regalo", "go": "#Pijamas"}, {"f": "g_a8dec0e5.webp", "n": "Correa Michael Kors en caja regalo", "v": "Monograma MK · S/M y L/XL", "go": "BIL-MK-021"}, {"f": "g_3e992cd2.webp", "n": "Billetera GUESS con correa de mano", "v": "En caja de regalo GUESS", "go": null}, {"f": "g_94c5e198.webp", "n": "Set Ariana Grande thank u, next 2.0", "v": "Perfume 30 ml + body mist 50 ml", "go": null}, {"f": "g_c0ac814b.webp", "n": "Set GUESS para mujer", "v": "Perfume + body mist", "go": null}, {"f": "g_be8377c5.webp", "n": "Tarjetero GUESS con llavero de cadena", "v": "En caja de regalo GUESS", "go": null}, {"f": "g_38bcafe2.webp", "n": "Set Rabanne Fame", "v": "Dos perfumes mini", "go": null}, {"f": "g_67ce1a08.webp", "n": "Billeteras GUESS denim", "v": "Varios modelos con monograma", "go": null}, {"f": "g_6bb0ace0.webp", "n": "Tarjetero Nautica con sencillero", "v": "Rojo con logo grabado", "go": "BIL-NA-022"}, {"f": "g_51c0831e.webp", "n": "Billetera GUESS con correa", "v": "Gris con logo dorado", "go": null}, {"f": "g_35548b68.webp", "n": "Set Calvin Klein CK One", "v": "Perfume + crema + gel + mini", "go": null}];const st=$('#stage'),dots=$('#dots');st.classList.add('gift');let k=0,t;
+ const ask=n=>wa(`¡Hola Kata’s Trade! 🎁 Quisiera consultar el precio de: ${n}`);
+ $$('[data-wa-gift]').forEach(a=>{a.href=wa('¡Hola Kata’s Trade! 🎁 Quisiera consultar el precio de sus opciones de regalo.');a.target='_blank';a.rel='noopener'});
+ G.forEach((g,i)=>{const d=el('div','sl'+(i?'':' on'));const im=el('img');im.src='img/'+g.f;im.alt=g.n;if(i)im.loading='lazy';const c=el('div','cap');const tx=el('div');tx.append(el('b',null,g.n),el('small',null,g.v));
+  const p=g.go&&g.go[0]!=='#'?P.find(p=>p.sku===g.go):null;c.append(tx,el('span','go',p?'Ver producto →':g.go?'Ver modelos →':'Consultar precio →'));d.append(im,c);
+  d.onclick=()=>{if(p)openP(p,d);else if(g.go){pick(g.go.slice(1));$('#catalogo').scrollIntoView({behavior:'smooth'})}else open(ask(g.n),'_blank')};st.insertBefore(d,dots);
+  const b=el('button');b.setAttribute('aria-label','Regalo '+(i+1));b.onclick=e=>{e.stopPropagation();show(i);restart()};dots.append(b)});
  function show(i){const s=st.querySelectorAll('.sl');s[k].classList.remove('on');k=(i+s.length)%s.length;s[k].classList.add('on');[...dots.children].forEach((b,j)=>b.setAttribute('aria-current',j===k))}
  function restart(){clearInterval(t);if(!matchMedia('(prefers-reduced-motion: reduce)').matches)t=setInterval(()=>show(k+1),4200)}
  st.addEventListener('mouseenter',()=>clearInterval(t));st.addEventListener('mouseleave',restart);
