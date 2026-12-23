@@ -533,8 +533,8 @@ body.wr-open .wrap,body.wr-open #snow{visibility:hidden}
 @keyframes hsin{from{transform:translate(-50%,-50%) scale(0)}}
 .tp-hs{position:absolute;width:46px;height:46px;transform:translate(-50%,-50%);border:0;padding:0;border-radius:50%;background:radial-gradient(circle,rgba(255,255,255,1) 0,rgba(255,215,90,.85) 38%,rgba(255,215,90,0) 72%);cursor:pointer;-webkit-tap-highlight-color:transparent}
 .tp-hs span{display:inline-block;font-size:24px;filter:drop-shadow(0 0 6px #fff) drop-shadow(0 0 10px #ffd34d);animation:twk2 1.4s ease-in-out infinite}
-.tp-hs:not(.got)::after{content:"";position:absolute;inset:-6px;border-radius:50%;border:3px solid #ffd34d;animation:ring 1.8s ease-out infinite}
-@keyframes ring{from{transform:scale(.6);opacity:1}to{transform:scale(1.5);opacity:0}}
+.tp-hs:not(.got)::after{content:"";position:absolute;inset:-6px;border-radius:50%;border:3px solid #ffd34d;animation:tpring 1.8s ease-out infinite}
+@keyframes tpring{from{transform:scale(.6);opacity:1}to{transform:scale(1.5);opacity:0}}
 @keyframes twk2{50%{transform:scale(1.25) rotate(10deg)}}
 .tp-hs.got{background:radial-gradient(circle,rgba(255,255,255,.85) 0,rgba(255,255,255,0) 70%)}.tp-hs.got span{animation:none}
 .tp-h2{text-align:center;font:800 13.5px/1.4 Quicksand,sans-serif;color:#9c1745;margin:10px 4px 0}
@@ -789,7 +789,7 @@ body.wr-open .wrap,body.wr-open #snow{visibility:hidden}
 .gb-man.hs{width:260px}.gb-man.hs .hp{opacity:0;transform:translateY(-30px);transition:opacity .5s,transform .5s cubic-bezier(.3,1.6,.5,1)}.gb-man.hs .hp.on,.gb-man.hs.all .hp{opacity:1;transform:none}
 .gb-i.no{animation:shake .4s}
 
-.sc{width:min(94vw,460px);margin:14px auto 40px;border-radius:24px;overflow:hidden;background:linear-gradient(#3a1a0a,#1c0c04);border:2px solid #c9a46a;color:#fff;box-shadow:0 20px 50px rgba(0,0,0,.5)}
+.sc27{width:min(94vw,460px);margin:14px auto 40px;border-radius:24px;overflow:hidden;background:linear-gradient(#3a1a0a,#1c0c04);border:2px solid #c9a46a;color:#fff;box-shadow:0 20px 50px rgba(0,0,0,.5)}
 .sc-in{display:flex;flex-direction:column;align-items:center;text-align:center;padding:20px 14px 26px;gap:8px}
 .sc-k{margin:0;font:800 12px Poppins,sans-serif;letter-spacing:.14em;color:#f5cf5a}.sc-in>h2{margin:0;font:400 clamp(36px,11vw,46px)/1.05 "Great Vibes",cursive}.sc-s{margin:0;font:700 14px Quicksand,sans-serif;color:#f3dcb5}
 .sc-roll{width:100%;display:flex;flex-direction:column;align-items:center;margin-top:8px}
@@ -814,7 +814,7 @@ body.wr-open .wrap,body.wr-open #snow{visibility:hidden}
 .sy-c.flip .fr{transform:rotateY(-180deg)}.sy-c.flip .bk{transform:rotateY(0)}
 .sy-end{margin-top:14px}.sy-l{background:rgba(255,255,255,.08);border-radius:18px;padding:16px;animation:up .6s both}.sy-l p{margin:0;font:500 20px/1.5 "Dancing Script",cursive;white-space:pre-line}.sy-sg{margin-top:10px!important;color:#f5cf5a}
 .sy-btn{margin-top:12px;width:100%;min-height:50px;border:0;border-radius:14px;background:rgba(255,255,255,.15);color:#fff;font:800 15px Poppins,sans-serif}
-.cw{width:min(94vw,440px);margin:14px auto 40px;border-radius:24px;overflow:hidden;background:linear-gradient(#ff7eb3,#c8306a);border:4px solid #fff;color:#fff;box-shadow:0 20px 50px rgba(0,0,0,.4)}
+.clw{width:min(94vw,440px);margin:14px auto 40px;border-radius:24px;overflow:hidden;background:linear-gradient(#ff7eb3,#c8306a);border:4px solid #fff;color:#fff;box-shadow:0 20px 50px rgba(0,0,0,.4)}
 .cw-in{padding:14px 14px 22px;display:flex;flex-direction:column;align-items:center;gap:10px}
 .cw-top{width:100%;display:flex;justify-content:space-between;font:800 15px Poppins,sans-serif}
 .cw-box{position:relative;width:100%;height:330px;border-radius:16px;overflow:hidden;background:linear-gradient(rgba(255,255,255,.55),rgba(220,240,255,.35)),radial-gradient(circle at 30% 20%,#fff,#bfe3ff);border:6px solid #fff;box-shadow:inset 0 0 30px rgba(0,0,0,.15)}
@@ -1908,7 +1908,7 @@ function ginger(n,d){
 
 function scroll27(n,d){
   const L=d.items||[];
-  show(`<div class="sc" id="sc"><div class="sc-in" id="scin"></div></div>`);
+  show(`<div class="sc27" id="sc"><div class="sc-in" id="scin"></div></div>`);
   const root=$('#sc'),inn=$('#scin'),alive=()=>document.body.contains(root);
   const nt=[523,659,784,1047].map(bellURL);const snd=(i,v)=>{try{const a=new Audio(nt[i%4]);a.volume=v||.35;a.play().catch(()=>{})}catch(e){}};
   const vib=p=>{try{navigator.vibrate&&navigator.vibrate(p)}catch(e){}};
@@ -1974,7 +1974,7 @@ function sinceYes(n,d){
 }
 function claw(n,d){
   const TOYS=d.toys||['🧸','🐰','🐶','🐱','🐻','🐼'];let coins=d.coins||3,tries=0,busy=false;
-  show(`<div class="cw" id="cw"><div class="cw-in" id="cwin"></div></div>`);
+  show(`<div class="clw" id="cw"><div class="cw-in" id="cwin"></div></div>`);
   const root=$('#cw'),inn=$('#cwin'),alive=()=>document.body.contains(root);
   const nt=[392,523,659,784,1047].map(bellURL),bad=bellURL(140);const snd=(u,v)=>{try{const a=new Audio(u);a.volume=v||.4;a.play().catch(()=>{})}catch(e){}};
   const vib=p=>{try{navigator.vibrate&&navigator.vibrate(p)}catch(e){}};const sleep=ms=>new Promise(r=>setTimeout(r,ms));
