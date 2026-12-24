@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Mi calendario</title>
+<meta name="robots" content="noindex,nofollow">
+<meta name="referrer" content="no-referrer">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffc9d4">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Mi calendario">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icono-192.png"><link rel="apple-touch-icon" href="icono-192.png">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;700;800&display=swap">
+<style>
+:root{color-scheme:light;--rosa:#ffc9d4;--ink:#3b0920;--fuerte:#c2104d;--sombra:#e79caf;--sol:#ffd84d}
+*{box-sizing:border-box;min-width:0;-webkit-tap-highlight-color:transparent}[hidden]{display:none!important}
+html{height:100%}body{margin:0;min-height:100%;background:var(--rosa);color:var(--ink);font:16px/1.45 Figtree,system-ui,sans-serif}
+main{max-width:480px;margin:auto;padding:calc(16px + env(safe-area-inset-top)) 16px calc(24px + env(safe-area-inset-bottom));display:grid;gap:16px}
+h1,h2,p{margin:0;text-wrap:pretty}h1{font-weight:800;font-size:clamp(28px,8.4vw,36px);line-height:1.05}h2{font-size:22px;font-weight:800;line-height:1.15}
+button,input,select{font:inherit;color:inherit}button{cursor:pointer;touch-action:manipulation}
+.b{display:grid;place-items:center;width:100%;min-height:50px;padding:8px 18px;border-radius:25px;border:2px solid currentColor;background:none;font-weight:700;color:inherit;text-decoration:none;text-align:center}.b.p{background:var(--fuerte);border-color:var(--fuerte);color:#fff}
+:focus-visible{outline:3px solid var(--fuerte);outline-offset:2px}
+.cab{display:flex;justify-content:space-between;align-items:center;gap:14px}.cab div:first-child{display:grid;gap:6px}
+#ra{flex:none;width:92px;height:92px;border-radius:50%;background:var(--fuerte);color:#fff;display:grid;place-content:center;justify-items:center}#ra b{font-size:42px;line-height:.95;font-weight:800}#ra span{font-size:13px;font-weight:700}
+.cal{background:#fff;border-radius:26px;padding:8px 8px 14px;box-shadow:0 10px 0 var(--sombra);margin-bottom:8px}
+.nav{display:flex;justify-content:space-between;align-items:center;font-weight:800;font-size:18px}.nav button{width:48px;height:48px;border:0;background:none;font-size:28px}.nav button:disabled{opacity:.2}
+.g{display:grid;grid-template-columns:repeat(7,minmax(0,1fr))}.sem{font-size:13px;font-weight:500;text-align:center;padding-bottom:4px}
+.d{border:0;background:none;padding:4px 0;min-height:74px;display:grid;justify-items:center;align-content:start;gap:4px;font-size:13px;line-height:1.05}.d:disabled{cursor:default;color:inherit}
+.d i{font-style:normal;font-weight:700;font-size:16px;width:38px;height:38px;border-radius:50%;display:grid;place-items:center;background:#ffe9ee}
+.d.fut i{background:none;opacity:.55}.d.des i{background:none;border:2px dotted var(--sombra)}
+.d.hoy i{background:var(--sol);box-shadow:0 0 0 3px var(--fuerte)}.d.falta i{background:none;border:2px solid var(--fuerte);color:var(--fuerte)}
+.d.si i{background:var(--fuerte);box-shadow:none}.d.si i::after{content:"";width:10px;height:18px;border:solid #fff;border-width:0 4px 4px 0;transform:translateY(-2px) rotate(42deg)}
+.tarj{background:#fff;border-radius:22px;padding:16px;display:grid;gap:12px}label{display:grid;gap:4px;font-weight:700}
+input,select{width:100%;min-height:48px;font-size:16px;padding:8px 12px;border-radius:14px;border:2px solid #d98ea3;background:#fff}
+summary{font-weight:800;min-height:44px;display:flex;align-items:center;cursor:pointer}details form{display:grid;gap:12px}
+dialog{border:0;border-radius:28px 28px 0 0;padding:20px 18px calc(20px + env(safe-area-inset-bottom));width:100%;max-width:480px;margin:auto auto 0;color:var(--ink)}dialog::backdrop{background:#2b0a1ab0}dialog form{display:grid;gap:12px}
+.err{color:#a00a3e;font-weight:700}.err:empty{display:none}
+</style>
+</head>
+<body><main>
+<div class="cab"><div><h1 id="tit" aria-live="polite"></h1><p id="sub"></p></div><div id="ra"><b id="rn">0</b><span>seguidas</span></div></div>
+<button class="b p" id="ya">Ya la tomé</button>
+<div class="cal"><div class="nav"><button id="ant" aria-label="Mes anterior">‹</button><span id="mes"></span><button id="sig" aria-label="Mes siguiente">›</button></div>
+<div class="g sem" aria-hidden="true"><span>lun</span><span>mar</span><span>mié</span><span>jue</span><span>vie</span><span>sáb</span><span>dom</span></div><div class="g" id="cel"></div></div>
+<a class="b p" id="wa" target="_blank" rel="noopener">Enviar por WhatsApp</a>
+<div class="tarj"><p><strong>Hora promedio:</strong> <span id="pro"></span></p><p>Si se saltó una, lo que toca hacer depende de la marca: miren el prospecto o pregunten en la farmacia. Hasta confirmarlo, usen condón.</p></div>
+<details class="tarj" id="aj"><summary>Ajustes</summary><form id="fa">
+<label>Tipo de blíster<select id="tipo"><option value="28">28 pastillas, una cada día</option><option value="21">21 pastillas y 7 días de descanso</option></select></label>
+<label>¿Qué día empezó el blíster actual?<input type="date" id="ini" required></label><label>Hora habitual<input type="time" id="hh" required></label>
+<button class="b p">Guardar</button><p id="ok" role="status"></p></form>
+<p>Los datos quedan en este celular. Si se borran los datos del navegador, se pierden, salvo lo último que enviaste por WhatsApp.</p></details>
+<div class="tarj" id="rec" hidden><p id="rtx"></p><button class="b" id="mio">Usar estos datos en mi calendario</button></div>
+</main>
+<dialog id="dl" aria-labelledby="dt"><form id="fd"><h2 id="dt"></h2><label>Hora en que la tomaste<input type="time" id="hd" required></label><p class="err" id="er" role="alert"></p><button class="b p">Guardar</button><button type="button" class="b" id="qu">Quitar check</button><button type="button" class="b" id="ce">Cerrar</button></form></dialog>
+<script>
+{
+const $=i=>document.getElementById(i),D=864e5,mod=(a,b)=>((a%b)+b)%b;
+const aN=(y,m,d)=>Date.UTC(y,m,d)/D,hoy=()=>{const d=new Date();return aN(d.getFullYear(),d.getMonth(),d.getDate())},min=()=>{const d=new Date();return d.getHours()*60+d.getMinutes()};
+const f=(n,o)=>new Date(n*D).toLocaleDateString('es-PE',{timeZone:'UTC',...o}),may=s=>s[0].toUpperCase()+s.slice(1),iso=n=>new Date(n*D).toISOString().slice(0,10);
+const p2=x=>String(x).padStart(2,'0'),h12=m=>(Math.floor(m/60)%12||12)+':'+p2(m%60),hora=m=>h12(m)+(m<720?'\u00a0a.\u00a0m.':'\u00a0p.\u00a0m.'),h24=m=>p2(Math.floor(m/60))+':'+p2(m%60),aM=v=>{const[a,b]=v.split(':');return a*60+ +b};
+const lee=k=>{try{return JSON.parse(localStorage.getItem(k))}catch{return null}},graba=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v));return true}catch{return false}};
+/* E: {t:{día:minuto}, ini, tipo, h, env} */
+const nuevo=()=>({t:{},ini:hoy(),tipo:28,h:840});
+function empaca(e){const H=hoy(),k=Object.keys(e.t).map(Number).filter(n=>n>H-92).sort((a,b)=>a-b),b=k[0]??H;return[1,e.ini,e.tipo,e.h,Math.floor(Date.now()/6e4),b,k.map(n=>(n-b).toString(36)+'-'+e.t[n].toString(36)).join('_')].join('.')}
+function abre(s){const a=s.split('.');if(a.length!==7||a[0]!=='1')return null;const[,ini,tipo,h,env,b]=a.map(Number);if(![ini,tipo,h,env,b].every(Number.isInteger)||h<0||h>1439)return null;const t={};for(const x of a[6].split('_')){const[o,m]=x.split('-').map(v=>parseInt(v,36));if(o>=0&&o<400&&m>=0&&m<1440)t[b+o]=m}return{t,ini,tipo:tipo===21?21:28,h,env}}
+let mio=lee('cal-mio'),rec=lee('cal-rec'),ver=false;
+function llega(){const m=/^#v=(.+)$/.exec(location.hash);if(!m)return;const r=abre(m[1]);if(r){rec=r;graba('cal-rec',r);ver=true}history.replaceState(null,'',location.pathname)}
+llega();if(!mio&&rec)ver=true;
+let E,off=0,dia=0;
+const desc=n=>mod(n-E.ini,28)>=E.tipo,prim=()=>Math.min(hoy(),...Object.keys(E.t).map(Number));
+const st=n=>{const H=hoy();return E.t[n]!=null?'si':n>H?(desc(n)?'des':'fut'):desc(n)?'des':n===H?'hoy':n<prim()?'':'falta'};
+function racha(){let c=0,n=hoy();if(st(n)==='hoy')n--;for(let i=0;i<4000;i++,n--){const s=st(n);if(s==='si')c++;else if(s!=='des')break}return c}
+function pinta(){
+  E=ver?rec:(mio||nuevo());const H=hoy(),s=st(H),m=E.t[H],r=racha();
+  $('tit').textContent=s==='si'?(ver?'Hoy ya la tomó':'Listo por hoy'):s==='des'?'Hoy es descanso':ver?'Hoy sin marcar':'Hoy toca pastilla';
+  $('sub').textContent=ver?`Recibido el ${new Date(E.env*6e4).toLocaleDateString('es-PE',{day:'numeric',month:'long'})} a las ${(d=>hora(d.getHours()*60+d.getMinutes()))(new Date(E.env*6e4))}.`+(s==='si'?` La tomó a las ${hora(m)}.`:''):s==='si'?`Quedó marcada a las ${hora(m)}.`:s==='des'?'No toca pastilla.':`${may(f(H,{weekday:'long',day:'numeric',month:'long'}))}. Tu hora es ${hora(E.h)}.`;
+  $('sub').textContent=$('sub').textContent.replace(/m\.\./g,'m.');$('rn').textContent=r;$('ya').hidden=ver||s!=='hoy';$('wa').hidden=$('aj').hidden=ver;$('rec').hidden=!ver;$('rtx').textContent='Este calendario es una copia de solo lectura. Se actualiza cuando abres el próximo enlace que te envíen.';$('mio').textContent=mio?'Volver a mi calendario':'Usar estos datos en mi calendario';
+  const d=new Date(H*D),y=d.getUTCFullYear(),mm=d.getUTCMonth()+off,a=aN(y,mm,1),z=aN(y,mm+1,0),g=mod(new Date(a*D).getUTCDay()-1,7);
+  $('mes').textContent=may(f(a,{month:'long',year:'numeric'}));$('sig').disabled=off>=1;$('ant').disabled=off<=-24;
+  let o='<span></span>'.repeat(g);for(let n=a;n<=z;n++){const e=st(n),t=E.t[n];o+=`<button class="d ${e}" data-n="${n}" ${ver||n>H?'disabled':''} aria-label="${f(n,{weekday:'long',day:'numeric',month:'long'})}${e==='si'?', tomada a las '+hora(t):e==='falta'?', sin marcar':e==='des'?', descanso':''}"><i>${e==='si'?'':n-a+1}</i>${e==='si'?`<span>${h12(t)}<br>${t<720?'am':'pm'}</span>`:e==='falta'?'<span>falta</span>':e==='hoy'?'<b>hoy</b>':''}</button>`}
+  $('cel').innerHTML=o;const v=Object.entries(E.t).filter(([n])=>n>H-30).map(x=>x[1]);$('pro').textContent=v.length?hora(Math.round(v.reduce((x,q)=>x+q,0)/v.length))+' en los últimos 30 días':'aparecerá cuando haya marcas';
+  if(!ver)$('wa').href='https://wa.me/?text='+encodeURIComponent((s==='si'?`✓ Listo, ${hora(m)}`:'Mi calendario')+'\n'+location.origin+location.pathname+'#v='+empaca(E));
+}
+function pon(n,m){mio=mio||nuevo();if(m==null)delete mio.t[n];else mio.t[n]=m;if(!graba('cal-mio',mio))$('sub').textContent='';pinta();if(!lee('cal-mio'))$('sub').textContent='Este navegador no deja guardar. Sal del modo incógnito.';navigator.storage?.persist?.()}
+function abreD(n){dia=n;const t=E.t[n];$('dt').textContent=may(f(n,{weekday:'long',day:'numeric',month:'long'}));$('hd').value=h24(t??E.h);$('qu').hidden=t==null;$('er').textContent='';$('dl').showModal()}
+$('ya').onclick=()=>pon(hoy(),min());
+$('cel').onclick=e=>{const b=e.target.closest('.d');if(!b||b.disabled)return;const n=+b.dataset.n;n===hoy()&&E.t[n]==null?pon(n,min()):abreD(n)};
+$('fd').onsubmit=e=>{e.preventDefault();const m=aM($('hd').value);if(dia===hoy()&&m>min())return $('er').textContent='Esa hora todavía no llega.';$('dl').close();pon(dia,m)};
+$('qu').onclick=()=>{$('dl').close();pon(dia,null)};$('ce').onclick=()=>$('dl').close();
+$('ant').onclick=()=>{off--;pinta()};$('sig').onclick=()=>{off++;pinta()};
+$('aj').ontoggle=()=>{if($('aj').open){$('tipo').value=E.tipo;$('ini').value=iso(E.ini);$('hh').value=h24(E.h);$('ok').textContent=''}};
+$('fa').onsubmit=e=>{e.preventDefault();mio=mio||nuevo();mio.tipo=+$('tipo').value;mio.ini=Date.parse($('ini').value)/D;mio.h=aM($('hh').value);$('ok').textContent=graba('cal-mio',mio)?'Guardado':'Este navegador no deja guardar.';pinta()};
+$('mio').onclick=()=>{if(!mio){mio={t:{...rec.t},ini:rec.ini,tipo:rec.tipo,h:rec.h};graba('cal-mio',mio)}ver=false;pinta()};
+addEventListener('hashchange',()=>{llega();pinta()});let u=hoy();document.addEventListener('visibilitychange',()=>{if(!document.hidden)pinta()});setInterval(()=>{if(u!==hoy()){u=hoy();pinta()}},3e4);
+pinta();
+}
+</script></body></html>
