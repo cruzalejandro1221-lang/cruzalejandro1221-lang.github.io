@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="es-PE">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Trabajos para ti</title>
+<meta name="description" content="Avisos activos de relaciones comunitarias, campamento y logística en minería, en un solo lugar.">
+<meta name="robots" content="noindex,nofollow">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#12343A">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Trabajos">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon-192.png" type="image/png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:wght@400;500;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+<header class="cab">
+  <svg class="curvas" viewBox="0 0 800 160" preserveAspectRatio="xMaxYMid slice" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.4"><path d="M420 170c20-60 70-120 160-130s150 40 240 10"/><path d="M455 170c18-46 62-94 134-100s130 34 230 8"/><path d="M492 170c16-34 52-66 104-70s108 28 220 6"/><path d="M530 170c14-22 40-40 74-42s86 20 200 4"/><path d="M380 170c24-76 84-150 196-160s170 46 250 10"/><path d="M335 170C362 78 430-6 570-20"/><path d="M572 170c10-10 24-16 40-16s50 10 90 12"/></g></svg>
+  <div class="cab-in">
+    <div>
+      <h1>Trabajos para ti</h1>
+      <p id="estado" role="status">Cargando avisos…</p>
+    </div>
+    <button class="act" id="actualizar" type="button">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 11a8 8 0 1 0-2.3 5.7M20 4v7h-7"/></svg><span>Actualizar</span>
+    </button>
+  </div>
+</header>
+
+<nav class="tabs" aria-label="Secciones">
+  <button type="button" data-tab="avisos" aria-current="page">Avisos</button>
+  <button type="button" data-tab="mios">Mis avisos<b id="nMios" hidden></b></button>
+  <button type="button" data-tab="puestos">Puestos</button>
+  <button type="button" data-tab="mas">Más sitios</button>
+</nav>
+
+<main id="vista"></main>
+<div class="aviso" id="toast" role="status" aria-live="polite"></div>
+<noscript><p style="padding:20px">Activa JavaScript en el navegador para ver los avisos.</p></noscript>
+<script src="app.js" defer></script>
+</body>
+</html>

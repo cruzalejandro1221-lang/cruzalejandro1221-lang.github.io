@@ -1,0 +1,46 @@
+name: radar-papa
+# Busca avisos y actualiza papa/data/avisos.json (lo lee la app /papa)
+on:
+  schedule:
+    # 6:40, 9:40, 12:40, 15:40, 18:40 y 21:40 hora de Lima (UTC-5)
+    - cron: "40 11,14,17,20,23,2 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "papa/buscador/**"
+      - ".github/workflows/radar-papa.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: radar-papa
+  cancel-in-progress: false
+
+jobs:
+  buscar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: papa/buscador/requirements.txt
+      - run: pip install -r papa/buscador/requirements.txt
+      - name: Buscar avisos
+        run: python papa/buscador/buscar.py
+      - name: Guardar resultados
+        run: |
+          git config user.name "radar-papa[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add papa/data
+          if git diff --cached --quiet; then echo "Sin cambios"; exit 0; fi
+          git commit -m "Radar papá: $(python -c "import json;print(json.load(open('papa/data/avisos.json'))['count'],'avisos')")"
+          for i in 1 2 3; do
+            git pull --rebase -X theirs origin main && git push && exit 0
+            sleep 5
+          done
+          exit 1
