@@ -176,10 +176,11 @@ function tarjeta(j, guardado) {
   const [sig, cat] = CATS[j.cat] || ['', ''];
   const marcas = [];
   if (!guardado && visita && j.first > visita) marcas.push(['top', 'Nuevo']);
-  if (j.fit >= 58) marcas.push(['top', j.est === 'titulo' ? 'Calza con tu experiencia' : j.fit >= 74 ? 'Muy bueno para ti' : 'Bueno para ti']);
+  if (j.fit >= 58 && !j.ojo.includes('confirmar')) marcas.push(['top', j.est === 'titulo' ? 'Calza con tu experiencia' : j.fit >= 74 ? 'Muy bueno para ti' : 'Bueno para ti']);
   if (j.pay) marcas.push(['plata', j.pay]);
   j.tipos.forEach((t) => marcas.push(['', TIPO[t]]));
   if (j.est) marcas.push([j.est === 'titulo' ? 'ojo' : 'top', EST[j.est]]);
+  if (j.ojo.includes('confirmar')) marcas.push(['ojo', 'Confirma con la empresa']);
   if (j.ojo.includes('ingeniero')) marcas.push(['ojo', 'Pide ingeniero']);
   if (j.ojo.includes('quechua')) marcas.push(['ojo', 'Exige quechua']);
   if (j.ojo.includes('quechua_plus')) marcas.push(['', 'Valora el quechua']);
@@ -193,6 +194,7 @@ function tarjeta(j, guardado) {
     <p class="emp">${esc(bonito(j.company, true))}</p>
     <p class="datos"><span>${esc(bonito(j.loc, true) || 'Lugar no indicado')}</span><span>${j.date ? 'Publicado ' + cuando(j.date) : 'Encontrado ' + cuando(j.first)}</span>${cierre ? `<span${f <= 3 ? ' class="urge"' : ''}>${cierre}</span>` : ''}</p>
     ${marcas.length ? `<ul class="marcas">${marcas.map(([c, t]) => `<li${c ? ` class="${c}"` : ''}>${esc(t)}</li>`).join('')}</ul>` : ''}
+    ${j.ojo.includes('confirmar') ? '<p class="duda">Este aviso usa un texto genérico que se repite con varias empresas. Antes de mandar tus datos, confirma el puesto en la web de la empresa o por teléfono.</p>' : ''}
     <details class="mas"><summary>Leer resumen</summary>${j.why.length ? `<h4>Por qué te conviene</h4><ul>${j.why.map((w) => `<li>${esc(w)}</li>`).join('')}</ul>` : ''}${j.sum ? `<h4>Qué dice el aviso</h4><p>${esc(j.sum)}</p>` : ''}</details>
     ${m.s === 'postulado' ? `<p class="seg">Marcaste que postulaste ${cuando(m.t)}.</p>` : ''}
     ${activo && x ? `<a class="ir" href="${esc(x.href)}" target="_blank" rel="noopener noreferrer">Ver aviso y postular ${I.sale}</a>

@@ -443,7 +443,7 @@ def revisar_originales(crudos):
     return [j for j in crudos if j["id"] not in fuera], len(fuera)
 
 
-def armar(c: dict, antes: dict | None) -> dict | None:
+def armar(c: dict, antes: dict | None, dudosos=frozenset()) -> dict | None:
     desc = c.get("desc") or ""
     todo = " ".join([c["title"], c["company"], desc, c.get("extra", "")])
     cat = R.clasificar(c["title"], ("unidad minera " if c.get("minero") else "") + desc, c["company"])
@@ -452,6 +452,8 @@ def armar(c: dict, antes: dict | None) -> dict | None:
     ojo = R.avisos_cuidado(desc)
     if "dinero" in ojo:  # ningún trabajo serio cobra por postular
         return None
+    if c["id"] in dudosos:
+        ojo.append("confirmar")
     fecha = c.get("date") or ""
     if len(fecha) == 10:
         fecha += "T12:00:00Z"
@@ -476,7 +478,24 @@ def armar(c: dict, antes: dict | None) -> dict | None:
     return j
 
 
+def genericos(crudos) -> set:
+    """Avisos escritos con una plantilla genérica que se repite con empresas distintas: conviene confirmarlos."""
+    return {c["id"] for c in crudos if re.search(r"resumen del puesto:? (buscamos|estamos en busca)", R.norm(c.get("desc")))}
+
+
 PRIO = {"bumeran": 0, "computrabajo": 1, "linkedin": 2, "estado": 0, "empleosmineria": 3}
+
+
+def mismo(a, b) -> bool:
+    """El mismo puesto publicado en dos bolsas con el nombre de la empresa escrito distinto."""
+    if a["src"] == b["src"] or a["reg"] != b["reg"]:
+        return False
+    ta, tb = (re.sub(r"[^a-z0-9]", "", R.norm(x["title"])) for x in (a, b))
+    if ta != tb:
+        return False
+    genericas = {"minera", "compania", "sociedad", "empresa", "grupo", "consorcio", "contratistas", "generales", "confidencial"}
+    pa, pb = ({w for w in re.findall(r"[a-z]{4,}", R.norm(x["company"])) if w not in genericas and w != "peru"} for x in (a, b))
+    return bool(pa & pb)
 
 
 def sin_repetir(js):
@@ -487,7 +506,7 @@ def sin_repetir(js):
               re.sub(r"[^a-z0-9]", "", R.norm(j["company"]))[:14] + "|" + j["reg"]]
         if bmid:
             ks.append("bm" + bmid.group(1))
-        ya = next((llaves[k] for k in ks if k in llaves), None)
+        ya = next((llaves[k] for k in ks if k in llaves), None) or next((k for k in out if mismo(j, k)), None)
         if ya:
             if j["min"] and not ya["min"]:
                 ya["min"] = True
@@ -532,11 +551,12 @@ def main():
 
 def guardar(crudos, fuentes, anterior, vencidos=0):
     js, vistos, cache = [], set(), {}
+    dudosos = genericos(crudos)
     for c in crudos:
         if c["id"] in vistos:
             continue
         vistos.add(c["id"])
-        j = armar(c, anterior.get(c["id"]))
+        j = armar(c, anterior.get(c["id"]), dudosos)
         if j:
             js.append(j)
             if c.get("desc"):

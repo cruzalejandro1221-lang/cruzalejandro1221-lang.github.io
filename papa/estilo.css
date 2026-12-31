@@ -119,3 +119,4 @@ main{max-width:1120px;margin:0 auto;padding:18px 16px 70px}
   .cuerpo{padding:14px 13px 16px}.cuerpo h3{font-size:21px}.acc{grid-template-columns:1fr 1fr}.acc button:last-child:nth-child(3){grid-column:1/-1}
 }
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+.duda{margin-top:11px;padding:10px 13px;background:var(--alerta-f);color:#7A2A0E;border-left:5px solid var(--alerta);font-size:17px;max-width:68ch}

@@ -28,7 +28,8 @@ BUSQUEDAS = [
     "responsabilidad social", "community relations", "conflictos sociales",
     "saneamiento predial", "gestor predial", "administrador de campamento", "campamento minero",
     "logistica mina", "coordinador logistico proyecto", "administrador de obra",
-    "administrador de proyecto", "acopio de mineral",
+    "administrador de proyecto", "acopio de mineral", "consultor social", "supervisor social obra",
+    "locacion de servicios social",
 ]
 CT_SLUGS = [
     "relaciones-comunitarias", "relacionista-comunitario", "gestor-social", "gestion-social",
@@ -75,13 +76,18 @@ EXCLUIR = re.compile(
     r"mercaderista|promotor de|cobranza|\bbanca\b|credito|seguros? social|prevencionista|ssoma|"
     r"residente de obra|ingeniero residente|topograf|geolog|mecanic|electric|perforista|soldador|"
     r"comercio exterior|aduan|last mile|ultima milla|ecommerce|e-commerce|farmac|restaurante|cocin|"
-    r"pedagog|educativ|salud mental|adulto mayor|demuna|omaped|convivencia escolar)")
+    r"\bchef\b|vajiller|nutricion|\bhse\b|\bsst\b|limpieza|pedagog|educativ|salud mental|adulto mayor|demuna|omaped|convivencia escolar)")
+
+# solo para campamento, obra y logística (un "especialista social" de obra sí interesa)
+EXCLUIR_OBRA = re.compile(
+    r"calidad|equipos|costos|mantenimiento|hoteleria|infraestructura|gestion humana|gestion de personas|"
+    r"multifamiliar|inmobiliari|edificacion|vivienda")
 
 MINERIA = re.compile(
     r"(miner[ao]|mining|\bmina\b|unidad minera|antamina|cerro verde|freeport|southern|las bambas|\bmmg\b|"
     r"buenaventura|volcan|nexa|minsur|quellaveco|anglo american|yanacocha|newmont|hudbay|chinalco|glencore|"
     r"antapaccay|poderosa|barrick|shougang|marcobre|hochschild|gold fields|aruntani|boroo|horizonte|"
-    r"lumina|first quantum|antares|santa luisa|summa gold|la arena|raura|brocal|exploracion|perforacion diamantina)")
+    r"lumina|explomin|drill|stracon|\bjrc\b|geotec|norcobre|veta dorada|procesadora|first quantum|antares|santa luisa|summa gold|la arena|raura|brocal|exploracion|perforacion diamantina)")
 PROYECTOS = re.compile(
     r"(hidrocarbur|petrole|\bgas\b|energia|electric|transmision|construc|infraestructura|carretera|vial|"
     r"saneamiento|hidroelectric|concesion|consultora ambiental|ambiental|obra)")
@@ -137,10 +143,15 @@ def clasificar(titulo: str, texto: str = "", empresa: str = "") -> str | None:
         return None
     for cat, rx in CATS:
         if rx.search(t):
+            if cat in ("logistica", "campamento") and EXCLUIR_OBRA.search(t):
+                return None
             if cat in ("logistica", "campamento") and "campamento" not in t:
                 # logística y administración solo si son de mina, obra o proyecto
                 if not (MINERIA.search(ctx) or (cat == "campamento" and PROYECTOS.search(ctx))):
                     return None
+            if cat == "campamento" and "campamento" not in t and not MINERIA.search(ctx) \
+                    and re.search(r"multifamiliar|inmobiliari|edificacion|vivienda|departamentos en", ctx):
+                return None  # edificios en la ciudad: no es su rubro
             if cat == "logistica" and re.search(r"(analista|asistente|junior|\bjr\b)", t):
                 return None
             return cat
@@ -152,11 +163,12 @@ def tipos_contrato(texto: str, estado: bool = False) -> list[str]:
     t = norm(texto)
     out = []
     if re.search(r"recibos? por honorarios|por honorarios|\brxh\b|locacion de servicio|locador|orden de servicio|"
-                 r"prestacion de servicios|freelance|independiente", t):
+                 r"contrato (de|por) (prestacion de )?servicios|\bfreelance\b", t):
         out.append("honorarios")
     if re.search(r"consultoria individual|consultor(ia)? (externo|independiente|por producto)", t) and "honorarios" not in out:
         out.append("honorarios")
-    if re.search(r"por (obra|proyecto|campana|temporada|servicio especifico|actividad|producto|incremento de actividad)\b|"
+    if re.search(r"por (obra|proyecto|campana|temporada|servicio especifico|actividad|producto|(inicio o )?incremento( de actividad)?|"
+                 r"necesidad(es)? del? mercado)\b|"
                  r"plazo fijo|contrato (temporal|por|de) (\w+ )?(\d+|un|dos|tres|cuatro|seis) ?(\(\d+\) )?mes|temporal|eventual|"
                  r"suplencia|reemplazo|duracion del (proyecto|contrato|servicio)|contrato sujeto a", t):
         out.append("proyecto")
@@ -175,7 +187,9 @@ def estudios(texto: str) -> str:
                  r"tecnico,|carrera tecnica|estudios tecnicos|estudios universitarios en", t):
         return "flexible"
     if re.search(r"titulad|licenciad|colegiad|colegiatura|titulo profesional|titulo universitario|bachiller|"
-                 r"grado academico|formacion universitaria|profesional (en|de|universitari)|universitario completo", t):
+                 r"grado academico|formacion universitaria|universitari[oa] complet|"
+                 r"profesional(es)? (universitari|(en|de) (las carreras|carreras|la carrera|ciencias|sociolog|comunicaci|antropolog|"
+                 r"ingenier|administraci|economia|derecho|trabajo social|psicolog))", t):
         return "titulo"
     return ""
 
@@ -238,7 +252,7 @@ def resumen(texto: str, n: int = 700) -> str:
 
 
 # ---------------------------------------------------------------- qué tan bien calza
-BASE = {"comunidad": 62, "predios": 50, "campamento": 48, "mineral": 46, "logistica": 38}
+BASE = {"comunidad": 62, "predios": 50, "campamento": 48, "mineral": 46, "logistica": 42}
 TEMAS = [
     (r"convenio|negociaci|acuerdos con", 6, "Pide negociar acuerdos y convenios"),
     (r"licencia social|permiso\w* social", 5, "Habla de licencia social"),
@@ -276,6 +290,8 @@ def puntaje(j: dict, texto: str) -> tuple[int, list[str]]:
         s -= 14
     if re.search(r"\bjunior\b|\bjr\b|asistente", norm(j["title"])):
         s -= 10
+    if "confirmar" in j["ojo"]:
+        s -= 14
     if j.get("exp") and j["exp"] >= 5:
         s += 4
         por.append(f"Valora {j['exp']} años de experiencia o más")
