@@ -567,6 +567,8 @@ def guardar(crudos, fuentes, anterior, vencidos=0):
     for jid, a in anterior.items():
         if jid in vistos or (a.get("until") and a["until"] < hoy) or (R.dias(a.get("date"), NOW) or 0) > MAX_DIAS:
             continue
+        if not R.clasificar(a["title"], ("unidad minera " if a.get("min") else "") + a.get("sum", ""), a["company"]):
+            continue  # las reglas cambiaron y ya no corresponde
         caida = not fuentes.get(a["src"], {}).get("ok")
         activo = sigue_activo(s, a["url"])
         if activo:
