@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-31T16:14:19Z",
+"updated": "2026-12-31T22:49:19Z",
 "sources": {
 "empleosmineria": {
 "ok": true,
@@ -7,18 +7,18 @@
 "error": null
 },
 "bumeran": {
-"ok": true,
-"n": 83,
-"error": null
+"ok": false,
+"n": 0,
+"error": "Bumeran no respondió"
 },
 "computrabajo": {
 "ok": true,
-"n": 18,
+"n": 19,
 "error": null
 },
 "linkedin": {
 "ok": true,
-"n": 3,
+"n": 9,
 "error": null
 },
 "estado": {
@@ -27,8 +27,8 @@
 "error": null
 }
 },
-"removed": 2,
-"count": 67,
+"removed": 0,
+"count": 73,
 "jobs": [
 {
 "id": "em-17628",
@@ -40,7 +40,7 @@
 "cat": "comunidad",
 "date": "",
 "until": "",
-"url": "https://www.bumeran.com.pe/empleos/gestor-o-gestora-senior-de-relaciones-comunitarias-exploraciones-hochschild-1118481157.html",
+"url": "https://www.empleosmineria.pe/oferta-gestor-gestora-senior-relaciones-comunitarias-exploraciones-minera-hochschild-17628",
 "min": true,
 "tipos": [],
 "est": "",
@@ -51,7 +51,7 @@
 ],
 "sum": "Funciones Ejecutar y mantener actualizada la estrategia social para asegurar y mantener la viabilidad social de las actividades de exploración planificadas según el cronograma y presupuesto aprobado. Coordinar la preparación e implementación de actividades para la ejecución del plan estratégico de gestión social de Exploraciones Cu. Gestionar los recursos necesarios para el cumplimiento de los planes y programas de gestión social Exploraciones Cu. Implementar los procedimientos y herramientas necesarias enfocados a la gestión de riesgos y conflictos sociales en la cartera de proyectos de Exploraciones Cu. Coordinar y consensuar la programación del trabajo de campo con los posesionarios y/o…",
 "first": "2026-12-31T16:01:25Z",
-"check": "2026-12-31T16:14:19Z",
+"check": "2026-12-31T22:49:19Z",
 "fit": 91,
 "why": [
 "Es tu especialidad",
@@ -71,7 +71,7 @@
 "cat": "comunidad",
 "date": "",
 "until": "",
-"url": "https://www.bumeran.com.pe/empleos/coordinador-a-relaciones-comunitarias-u.m.-pallca-cia.-minera-santa-luisa-s.a.-1118429833.html",
+"url": "https://www.empleosmineria.pe/oferta-coordinador-relaciones-comunitarias-pallca-minera-santa-luisa-15922",
 "min": true,
 "tipos": [],
 "est": "titulo",
@@ -82,7 +82,7 @@
 ],
 "sum": "Funciones Fomentar el relacionamiento efectivo con los grupos de interés del AIS mediante el diálogo permanente y la atención oportuna de reclamos, acuerdos y compromisos asumidos en reuniones o convenios. Implementar y ejecutar los planes y estrategias de Relacionamiento Comunitario para construir, fortalecer y mantener relaciones de confianza con los stakeholders (comuneros, ganaderos, autoridades locales) del área de influencia social. Gestionar los riesgos sociales mediante la identificación, prevención, mitigación y resolución de conflictos, evitando que afecten el desarrollo de las operaciones de la UM Pallca. Monitorear, mapear y analizar los riesgos de implicancia social que puedan…",
 "first": "2026-12-31T15:57:10Z",
-"check": "2026-12-31T16:14:19Z",
+"check": "2026-12-31T22:49:19Z",
 "fit": 88,
 "why": [
 "Es tu especialidad",
@@ -102,7 +102,7 @@
 "cat": "comunidad",
 "date": "",
 "until": "",
-"url": "https://www.bumeran.com.pe/empleos/analista-de-empleo-local-mbm-luxco-sa.-sucursal-del-peru-1118703721.html",
+"url": "https://www.empleosmineria.pe/oferta-analista-empleo-local-minera-boroo-misquichilca-19937",
 "min": true,
 "tipos": [],
 "est": "flexible",
@@ -113,7 +113,7 @@
 ],
 "sum": "Funciones Ejecutar los procesos de reclutamiento, selección y seguimiento de trabajadores locales calificados y no calificados. Gestionar las actividades de empleo local de Lagunas Norte. Establecer y mantener relaciones constructivas con las comunidades. Identificar, monitorear y prevenir conflictos sociales. Publicidad",
 "first": "2026-12-31T15:57:10Z",
-"check": "2026-12-31T16:14:19Z",
+"check": "2026-12-31T22:49:19Z",
 "fit": 88,
 "why": [
 "Es tu especialidad",
@@ -121,6 +121,39 @@
 "Pide manejo de conflictos sociales",
 "Ya trabajaste en La Libertad",
 "Acepta técnicos o egresados"
+]
+},
+{
+"id": "em-19938",
+"src": "empleosmineria",
+"title": "Supervisor de Relaciones Comunitarias",
+"company": "MINERA BOROO MISQUICHILCA SA",
+"loc": "Santiago de Chuco, La Libertad",
+"reg": "La Libertad",
+"cat": "comunidad",
+"date": "",
+"until": "",
+"url": "https://www.empleosmineria.pe/oferta-supervisor-relaciones-comunitarias-minera-boroo-misquichilca-19938",
+"min": true,
+"tipos": [
+"planilla"
+],
+"est": "titulo",
+"exp": 5,
+"pay": "",
+"ojo": [
+"brevete"
+],
+"sum": "Funciones Implementar el Plan de Relaciones Comunitarias en Chachamudal, Tres Cruces y otras localidades del área de influencia, manteniendo una presencia permanente en campo. Gestionar los acuerdos y autorizaciones para el uso de terrenos superficiales, accesos y fuentes de agua, en coordinación con las áreas de Legal y Exploraciones. Identificar, registrar y atender quejas y reclamos, así como prevenir y gestionar oportunamente potenciales conflictos sociales. Mantener actualizado el mapeo de actores sociales y gestionar las relaciones con las autoridades comunales, la Municipalidad de Quiruvilca, las rondas campesinas y otros grupos de interés. Realizar el seguimiento al cumplimiento de…",
+"first": "2026-12-31T22:49:19Z",
+"check": "2026-12-31T22:49:19Z",
+"fit": 87,
+"why": [
+"Es tu especialidad",
+"Es del sector minero",
+"Pide manejo de conflictos sociales",
+"Es de exploración minera",
+"Incluye talleres o consulta previa"
 ]
 },
 {
@@ -224,7 +257,7 @@
 "cat": "comunidad",
 "date": "",
 "until": "",
-"url": "https://www.bumeran.com.pe/empleos/gestor-social-consorcio-minero-horizonte-s.a.-1118508391.html",
+"url": "https://www.empleosmineria.pe/oferta-gestor-social-consorcio-minero-horizonte-srl-18450",
 "min": true,
 "tipos": [
 "planilla"
@@ -235,7 +268,7 @@
 "ojo": [],
 "sum": "Funciones Gestionar el relacionamiento con comunidades y grupos de interés. Ejecutar y monitorear programas y proyectos sociales. Mantener actualizado el mapeo de actores y realizar análisis de riesgos sociales. Participar en reuniones, talleres, asambleas y procesos de diálogo y negociación. Monitorear el cumplimiento de compromisos sociales y ambientales. Identificar y gestionar preventivamente posibles riesgos sociales. Beneficios Ingreso a planilla con todos los beneficios de ley. Pertenecer a una sólida empresa del sector minero. Oportunidades de desarrollo profesional y capacitación continua. Excelente clima laboral y una cultura enfocada en la seguridad, la mejora continua y la…",
 "first": "2026-12-31T15:57:10Z",
-"check": "2026-12-31T16:14:19Z",
+"check": "2026-12-31T22:49:19Z",
 "fit": 81,
 "why": [
 "Es tu especialidad",
@@ -255,7 +288,7 @@
 "cat": "comunidad",
 "date": "",
 "until": "",
-"url": "https://www.bumeran.com.pe/empleos/jefa-o-jefe-de-gestion-social--exploraciones-hochschild-1118512637.html",
+"url": "https://www.empleosmineria.pe/oferta-jefa-jefe-gestion-social-exploraciones-minera-hochschild-18586",
 "min": true,
 "tipos": [],
 "est": "titulo",
@@ -264,7 +297,7 @@
 "ojo": [],
 "sum": "Funciones Gestionar y viabilizar los trabajos de perforación en el Proyecto. Gestionar las autorizaciones de uso de terreno superficial para otro de los proyectos. Liderar la gestión de permisos en campo para los proyectos priorizados por el área de Geología. Beneficios Cobertura de traslados desde determinadas ciudades (Lima, Arequipa y Cusco), alojamiento y alimentación al 100%. Publicidad",
 "first": "2026-12-31T16:01:25Z",
-"check": "2026-12-31T16:14:19Z",
+"check": "2026-12-31T22:49:19Z",
 "fit": 81,
 "why": [
 "Es tu especialidad",
@@ -284,7 +317,7 @@
 "cat": "comunidad",
 "date": "",
 "until": "",
-"url": "https://www.bumeran.com.pe/empleos/gestora-social-proyecto-mineros-explomin-del-peru-s.a.c.-1118495495.html",
+"url": "https://www.empleosmineria.pe/oferta-gestora-social-proyecto-mineros-explomin-del-peru-18083",
 "min": true,
 "tipos": [],
 "est": "titulo",
@@ -293,7 +326,7 @@
 "ojo": [],
 "sum": "Funciones Asesorar a los colaboradores en la resolución de problemáticas específicas y brindándole un espacio donde expresen lo que pudiese acontecer. Desarrollar niveles de comunicación entre los trabajadores y organización; con la finalidad de difundir los programas, comunicados, servicios y otros que se estén desarrollando. Brindar una atención especializada a los trabajadores y sus familias, mediante la Consejería y Orientación Individualizada. Realizar visitas Domiciliarias a las familias de los colaboradores. Realizar Inspecciones a Campamentos y Comedores con el objetivo de mejorar las condiciones y así poder brindar Calidad de Vida a los trabajadores. Ejecutar el Plan Anual de…",
 "first": "2026-12-31T16:01:25Z",
-"check": "2026-12-31T16:14:19Z",
+"check": "2026-12-31T22:49:19Z",
 "fit": 79,
 "why": [
 "Es tu especialidad",
@@ -354,7 +387,7 @@
 "ojo": [],
 "sum": "Funciones Del Cargo Supervisar la gestión social del concesionario, incluido el traslado del alumnado a PRT y la relación con APAFA, comunidad educativa, vecinos y municipalidades. Contribuir a la prevención y gestión de conflictos sociales vinculados al proyecto. Verificar el cumplimiento de los compromisos sociales asumidos en el proyecto. Cumplir con las políticas y procedimientos internos del Sistema Integrado de Gestión de Calidad, Medio Ambiente y de Seguridad y Salud en el Trabajo en las actividades que desempeña, entre otros. Antecedentes Profesionales Formación: Licenciatura en Sociología, Antropología, Ciencias de la Comunicación o carreras afines. Experiencia general mínima: 5…",
 "first": "2026-12-31T16:01:25Z",
-"check": "2026-12-31T16:14:19Z",
+"check": "2026-12-31T22:49:19Z",
 "fit": 76,
 "why": [
 "Es tu especialidad",
@@ -457,6 +490,37 @@
 ]
 },
 {
+"id": "ct-3ABE43664BD47EC561373E686DCF3405",
+"src": "computrabajo",
+"title": "Administrador de Campamento",
+"company": "GREEN PROJECT ASESORES & CONSULTORES S.A.C.",
+"loc": "Huamachuco, La Libertad",
+"reg": "La Libertad",
+"cat": "campamento",
+"date": "2026-12-31T12:00:00Z",
+"until": "",
+"url": "https://pe.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-administrador-de-campamento-huamachuco-en-huamachuco-3ABE43664BD47EC561373E686DCF3405",
+"min": true,
+"tipos": [
+"planilla"
+],
+"est": "",
+"exp": 10,
+"pay": "",
+"ojo": [],
+"sum": "funciones y elaboración del roster, asegurando una adecuada cobertura de los servicios. Liderar y administrar al personal a cargo, garantizando el cumplimiento de las funciones y objetivos operativos. Gestionar las quejas y reclamos, consolidando información para identificar oportunidades de mejora e implementar estrategias de solución. Supervisar los procesos de los diferentes servicios, garantizando una atención eficiente y de calidad. Coordinar y supervisar las capacitaciones del personal en temas de calidad, seguridad y otros relacionados con la operación. Supervisar la ejecución de eventos especiales y el montaje de bufetes, de acuerdo con los requerimientos del cliente. Controlar los…",
+"first": "2026-12-31T22:49:19Z",
+"check": "2026-12-31T22:49:19Z",
+"fit": 74,
+"why": [
+"Es del sector minero",
+"Incluye manejo de campamento",
+"Incluye manejo de presupuesto",
+"Ya trabajaste en La Libertad",
+"Valora 10 años de experiencia o más"
+]
+},
+{
 "id": "ct-5FC6D1DD56315EBF61373E686DCF3405",
 "src": "computrabajo",
 "title": "Relaciones comunitarias especialista",
@@ -475,7 +539,7 @@
 "ojo": [],
 "sum": "Estamos en busca de un especialista en Relaciones Comunitarias para incorporarse a nuestro equipo de manera presencial. En esta posición, serás responsable de gestionar y fortalecer los vínculos con la comunidad local, fomentando la colaboración y el compromiso con nuestros proyectos y actividades. Tu rol implicará la planificación y ejecución de eventos comunitarios, la coordinación con organizaciones locales y la gestión de relaciones con diferentes grupos de interés. Además, serás el enlace principal entre la empresa y la comunidad, asegurando una comunicación fluida y efectiva. Se requiere una persona con habilidades de liderazgo, capacidad para organizar eventos y un fuerte sentido de…",
 "first": "2026-12-31T16:01:25Z",
-"check": "2026-12-31T16:14:19Z",
+"check": "2026-12-31T22:49:19Z",
 "fit": 74,
 "why": [
 "Es tu especialidad",
@@ -563,7 +627,7 @@
 "ojo": [],
 "sum": "FUNCIONES: Gestionar los procesos administrativos de la unidad minera. Supervisar los servicios de alimentación, alojamiento, transporte y mantenimiento del campamento. Controlar la asistencia, tareos, descansos y documentación del personal. Coordinar el ingreso, permanencia y salida de los trabajadores de la unidad minera. Gestionar los requerimientos de materiales, insumos y servicios de las diferentes áreas. Realizar el seguimiento de presupuestos, gastos, rendiciones y caja chica. Coordinar con proveedores y contratistas el cumplimiento de los servicios asignados. Elaborar reportes e indicadores de gestión administrativa. Coordinar con las diferentes áreas para garantizar la continuidad…",
 "first": "2026-12-31T16:01:25Z",
-"check": "2026-12-31T16:14:19Z",
+"check": "2026-12-31T22:49:19Z",
 "fit": 71,
 "why": [
 "Es del sector minero",
@@ -602,35 +666,6 @@
 ]
 },
 {
-"id": "bm-1118714224",
-"src": "bumeran",
-"title": "Analista Senior Relaciones Comunitarias",
-"company": "SOCIEDAD MINERA CERRO VERDE S.A.A.",
-"loc": "Arequipa, Arequipa",
-"reg": "Arequipa",
-"cat": "comunidad",
-"date": "2026-12-29T20:11:02Z",
-"until": "",
-"url": "https://www.bumeran.com.pe/empleos/analista-senior-relaciones-comunitarias-1118714224.html",
-"min": true,
-"tipos": [],
-"est": "titulo",
-"exp": 3,
-"pay": "",
-"ojo": [
-"brevete"
-],
-"sum": "funciones inherentes a su cargo que le asigne sus superior inmediato Requisitos: Titulado o bachiller en Administración, Economía, Sociología, Piscología Social. Mínimo 03 años de experiencia en funciones similares de relacionamiento con comunidades, autoridades y grupos de interés, gestión de programas de empleo local, gestión de proyectos de desarrollo e inversión social, riesgos y conflictos sociales, de preferencia en el sector minero o industrias de gran envergadura.OTRAS CALIFICACIONES: Deseables estudios concluidos de postgrado en Gerencia Social, Gestión de Proyectos Sociales o similares Deseable inglés intermedio Deseable manejo de Office, PowerBi Indispensable contar con licencia…",
-"first": "2026-12-31T16:01:25Z",
-"check": "2026-12-31T16:14:19Z",
-"fit": 70,
-"why": [
-"Es tu especialidad",
-"Es del sector minero",
-"Pide manejo de conflictos sociales"
-]
-},
-{
 "id": "bm-1118714813",
 "src": "bumeran",
 "title": "Relacionista Comunitaria",
@@ -657,6 +692,35 @@
 "Es tu especialidad",
 "Es del sector minero",
 "Pide negociar acuerdos y convenios",
+"Pide manejo de conflictos sociales"
+]
+},
+{
+"id": "bm-1118714224",
+"src": "bumeran",
+"title": "Analista Senior Relaciones Comunitarias",
+"company": "SOCIEDAD MINERA CERRO VERDE S.A.A.",
+"loc": "Arequipa, Arequipa",
+"reg": "Arequipa",
+"cat": "comunidad",
+"date": "2026-12-29T20:11:02Z",
+"until": "",
+"url": "https://www.bumeran.com.pe/empleos/analista-senior-relaciones-comunitarias-1118714224.html",
+"min": true,
+"tipos": [],
+"est": "titulo",
+"exp": 3,
+"pay": "",
+"ojo": [
+"brevete"
+],
+"sum": "funciones inherentes a su cargo que le asigne sus superior inmediato Requisitos: Titulado o bachiller en Administración, Economía, Sociología, Piscología Social. Mínimo 03 años de experiencia en funciones similares de relacionamiento con comunidades, autoridades y grupos de interés, gestión de programas de empleo local, gestión de proyectos de desarrollo e inversión social, riesgos y conflictos sociales, de preferencia en el sector minero o industrias de gran envergadura.OTRAS CALIFICACIONES: Deseables estudios concluidos de postgrado en Gerencia Social, Gestión de Proyectos Sociales o similares Deseable inglés intermedio Deseable manejo de Office, PowerBi Indispensable contar con licencia…",
+"first": "2026-12-31T16:01:25Z",
+"check": "2026-12-31T16:14:19Z",
+"fit": 70,
+"why": [
+"Es tu especialidad",
+"Es del sector minero",
 "Pide manejo de conflictos sociales"
 ]
 },
@@ -732,7 +796,7 @@
 "cat": "comunidad",
 "date": "",
 "until": "",
-"url": "https://www.bumeran.com.pe/empleos/jefe-de-relaciones-publicas-comunitarias-e-informacion-shougang-hierro-peru-s.a.a.-1118507772.html",
+"url": "https://www.empleosmineria.pe/oferta-jefe-relaciones-publicas-comunitarias-informacion-shougang-hierro-peru-saa-18424",
 "min": true,
 "tipos": [
 "planilla"
@@ -745,12 +809,41 @@
 ],
 "sum": "Funciones Cumplir con lo establecido en el Reglamento Interno de Trabajo, Reglamento de Seguridad, Reglamento de Tránsito, Normas, Procedimientos y disposiciones dadas por la Empresa. Apoyar en la difusión de las Políticas, Cultura Organizacional, Código de Conducta y Disposiciones establecidas por la Alta Dirección de la Empresa. Asistir en la planificación y ejecución de actividades de relaciones públicas y comunicaciones con la población local, zonas de influencia, sector minero energético y autoridades. Colaborar en la gestión de campañas de fortalecimiento de la imagen institucional manteniendo contacto permanente con medios de comunicación locales. Apoyar en la elaboración de…",
 "first": "2026-12-31T15:57:10Z",
-"check": "2026-12-31T16:14:19Z",
+"check": "2026-12-31T22:49:19Z",
 "fit": 68,
 "why": [
 "Es tu especialidad",
 "Es del sector minero",
 "Incluye manejo de presupuesto"
+]
+},
+{
+"id": "ct-396BCDB72C565FE161373E686DCF3405",
+"src": "computrabajo",
+"title": "Supervisor de comedor 14x7 / experiencia en concesionaria y campamento minero UM Huaron en Pasco.",
+"company": "Sodexo Perú S.A.C.",
+"loc": "San Borja, Lima",
+"reg": "Lima y Callao",
+"cat": "campamento",
+"date": "2026-12-15T12:00:00Z",
+"until": "",
+"url": "https://pe.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-supervisor-de-comedor-14x7-experiencia-en-concesionaria-y-campamento-minero-um-huaron-en-pasco-en-san-borja-396BCDB72C565FE161373E686DCF3405",
+"min": true,
+"tipos": [
+"planilla"
+],
+"est": "flexible",
+"exp": 2,
+"pay": "",
+"ojo": [],
+"sum": "funciones adicionales que, en materia de su competencia, le sean asignadas de acuerdo con las necesidades del servicio. ¿Qué te ofrecemos? Ingreso a planilla con todos los beneficios de acuerdo a ley. Seguro de accidentes laborales (SCTR). Oportunidad de desarrollo profesional y grato ambiente laboral. Alimentación y hospedaje cubierto Gastos por transporte reintegrado. · ¡Nuestro ADN, nos hace una familia diferente! SODEXO considera la diversidad y la inclusión como prioridades de desarrollo clave, siendo uno de nuestros principales objetivos promover una cultura que acepta diferencias y celebra talentos únicos. ¡Anímate a ser parte de nuestra familia! ¡No te dejes sorprender! Sodexo no…",
+"first": "2026-12-31T22:49:19Z",
+"check": "2026-12-31T22:49:19Z",
+"fit": 68,
+"why": [
+"Es del sector minero",
+"Incluye manejo de campamento",
+"Acepta técnicos o egresados"
 ]
 },
 {
@@ -774,7 +867,7 @@
 "ojo": [],
 "sum": "¡Se parte de la compañía líder mundial en Servicios de Calidad de Vida- SODEXO! Estamos buscando el mejor talento que pueda asumir el cargo de JEFE DE CAMPAMENTO Operación minera! · ¿Qué Buscamos? - Profesional técnico y/o universitario de Administración hotelera, Administración de Negocios, Ingeniería de Industrias Alimentarias y/o carreras afines. Experiencia mínima de 01 años en la gestión de los servicios de alimentación, hotelería, recreación y lavandería en campamentos mineros y/o hidrocarburos. Conocimientos sólidos en Seguridad, Salud Ocupacional y Medio Ambiente. Disponibilidad para laborar bajo régimen 14x7. · ¿Qué lograras? · Ser responsable de la planificación, organización y…",
 "first": "2026-12-31T16:01:25Z",
-"check": "2026-12-31T16:14:19Z",
+"check": "2026-12-31T22:49:19Z",
 "fit": 68,
 "why": [
 "Es del sector minero",
@@ -801,7 +894,7 @@
 "ojo": [],
 "sum": "FUNCIONES: Supervisar y garantizar el correcto funcionamiento de las instalaciones del campamento. Controlar la asignación de habitaciones y las condiciones de habitabilidad. Supervisar los servicios de limpieza, alimentación y mantenimiento. Coordinar y controlar al personal a cargo. Verificar el cumplimiento de los estándares de calidad, higiene y seguridad. Gestionar los requerimientos y solucionar incidencias relacionadas con los servicios del campamento. Elaborar reportes de gestión y presentar resultados a la jefatura. COMPETENCIAS: Liderazgo y capacidad de organización. Comunicación efectiva. Planificación y resolución de problemas. Trabajo bajo presión. Orientación a resultados.…",
 "first": "2026-12-31T16:01:25Z",
-"check": "2026-12-31T16:14:19Z",
+"check": "2026-12-31T22:49:19Z",
 "fit": 68,
 "why": [
 "Es del sector minero",
@@ -830,13 +923,39 @@
 "ojo": [],
 "sum": "Funciones Participar en la planificación estratégica de las actividades de intervención en campo. Proponer estrategias de relacionamiento comunitario en las zonas de influencia del proyecto. Identificar y gestionar riesgos sociales que puedan impactar la operación. Mantener relaciones de confianza con comunidades, autoridades, líderes locales y demás grupos de interés. Gestionar oportunamente solicitudes, quejas y reclamos para prevenir potenciales conflictos. Recopilar, analizar y sistematizar información de campo para la elaboración de reportes y mapas sociales. Implementar programas sociales y realizar seguimiento a los indicadores asociados. Gestionar compromisos sociales, empleo local…",
 "first": "2026-12-31T16:01:25Z",
-"check": "2026-12-31T16:14:19Z",
+"check": "2026-12-31T22:49:19Z",
 "fit": 68,
 "why": [
 "Es tu especialidad",
 "Pide negociar acuerdos y convenios",
 "Pide manejo de conflictos sociales",
 "Valora 5 años de experiencia o más"
+]
+},
+{
+"id": "li-4505430738",
+"src": "linkedin",
+"title": "Gestor Social",
+"company": "Elecnor Perú",
+"loc": "Moquegua, Moquegua, Perú",
+"reg": "Moquegua",
+"cat": "comunidad",
+"date": "2026-12-22T12:00:00Z",
+"until": "",
+"url": "https://www.linkedin.com/jobs/view/4505430738/",
+"min": false,
+"tipos": [],
+"est": "",
+"exp": null,
+"pay": "",
+"ojo": [],
+"sum": "",
+"first": "2026-12-31T22:49:19Z",
+"check": "2026-12-31T22:49:19Z",
+"fit": 67,
+"why": [
+"Es tu especialidad",
+"Ya trabajaste en Moquegua"
 ]
 },
 {
@@ -893,6 +1012,34 @@
 "Pide negociar acuerdos y convenios",
 "Pide manejo de conflictos sociales",
 "Incluye talleres o consulta previa"
+]
+},
+{
+"id": "em-19666",
+"src": "empleosmineria",
+"title": "Relacionista comunitario/Gestor social - Sector minero - Zona Sur",
+"company": "JRC SAC",
+"loc": "Puno",
+"reg": "Puno",
+"cat": "comunidad",
+"date": "",
+"until": "",
+"url": "https://www.empleosmineria.pe/oferta-relacionista-comunitario-gestor-social-sector-minero-zona-sur-jrc-sac-19666",
+"min": true,
+"tipos": [
+"planilla"
+],
+"est": "titulo",
+"exp": 3,
+"pay": "",
+"ojo": [],
+"sum": "Formación academica Bachiller en Ciencias Sociales, Comunicación Social, Antropología o Carreras afines Publicidad Requisitos Experiencia mínima de 03 años en relaciones comunitarias, responsabilidad social en proyectos mineros o de construcción. Manejo de Office a nivel avanzado y Power BI intermedio. Disponibilidad para laborar en régimen 14x7 en Puno. Publicidad Beneficios Ingreso a planilla con todos los beneficios de ley. Alimentación y alojamiento cubierto al 100% EPS al 100% para el colaborador y su familiar directa. Oportunidad de desarrollo continuo.",
+"first": "2026-12-31T22:49:19Z",
+"check": "2026-12-31T22:49:19Z",
+"fit": 66,
+"why": [
+"Es tu especialidad",
+"Es del sector minero"
 ]
 },
 {
@@ -1076,20 +1223,16 @@
 "url": "https://www.linkedin.com/jobs/view/4500530196/",
 "min": false,
 "tipos": [],
-"est": "titulo",
-"exp": 5,
+"est": "",
+"exp": null,
 "pay": "",
-"ojo": [
-"quechua_plus"
-],
-"sum": "funciones relacionadas a su puesto de trabajo que le asigne su jefe inmediato. Requirements Bachiller universitario o especialización en Sociología, Antropología, Comunicación, Trabajo Social, Turismo, Administración o carreras afines, con formación o experiencia acreditada en gestión social. 5 años en funciones similares, preferentemente con experiencia en Cusco, turismo u hotelería y articulación con comunidades. 3 años de experiencia en relaciones comunitarias, gestión social o proyectos de desarrollo local Deseable conocimiento en sostenibilidad Conocimiento en prevención y gestión de conflictos Office intermedio Ingles básico deseable Quechua deseable Benefits Lo que ofrecemos: En…",
+"ojo": [],
+"sum": "",
 "first": "2026-12-31T16:06:51Z",
-"check": "2026-12-31T16:14:19Z",
+"check": "2026-12-31T22:49:19Z",
 "fit": 62,
 "why": [
-"Es tu especialidad",
-"Pide manejo de conflictos sociales",
-"Valora 5 años de experiencia o más"
+"Es tu especialidad"
 ]
 },
 {
@@ -1118,6 +1261,56 @@
 ]
 },
 {
+"id": "li-4504679812",
+"src": "linkedin",
+"title": "Superintendente de Gestión Social",
+"company": "AimTalent",
+"loc": "Lima, Perú",
+"reg": "Lima y Callao",
+"cat": "comunidad",
+"date": "2026-12-23T12:00:00Z",
+"until": "",
+"url": "https://www.linkedin.com/jobs/view/4504679812/",
+"min": false,
+"tipos": [],
+"est": "",
+"exp": null,
+"pay": "",
+"ojo": [],
+"sum": "",
+"first": "2026-12-31T22:49:19Z",
+"check": "2026-12-31T22:49:19Z",
+"fit": 62,
+"why": [
+"Es tu especialidad"
+]
+},
+{
+"id": "li-4500782396",
+"src": "linkedin",
+"title": "Relacionista Comunitario",
+"company": "SGS",
+"loc": "Comas, Perú",
+"reg": "",
+"cat": "comunidad",
+"date": "2026-12-15T12:00:00Z",
+"until": "",
+"url": "https://www.linkedin.com/jobs/view/4500782396/",
+"min": false,
+"tipos": [],
+"est": "",
+"exp": null,
+"pay": "",
+"ojo": [],
+"sum": "",
+"first": "2026-12-31T22:49:19Z",
+"check": "2026-12-31T22:49:19Z",
+"fit": 62,
+"why": [
+"Es tu especialidad"
+]
+},
+{
 "id": "li-4492202955",
 "src": "linkedin",
 "title": "Coordinador de Relaciones Comunitarias y Gestión Social",
@@ -1136,7 +1329,7 @@
 "ojo": [],
 "sum": "Funciones Del Cargo Implementar el Plan de Relacionamiento Comunitario de Tottus Perú y ejecutar los controles alineados al Estándar Corporativo y reportando indicadores y avances al comité de riesgos. Construir y mantener el mapa de actores/grupos de interés y la matriz de priorización de tiendas críticas, definiendo indicadores de gestión y resultado (planes activos, acuerdos cumplidos, tiempos de respuesta, reducción de incidentes). Coordinar con Medioambiente, Marketing/Comunicaciones, Operaciones, Gestión Humana y Legal la gestión integral de reclamos. Liderar el relacionamiento con municipalidades, juntas vecinales y autoridades locales durante los procesos de expansión, remodelación…",
 "first": "2026-12-31T16:01:25Z",
-"check": "2026-12-31T16:14:19Z",
+"check": "2026-12-31T22:49:19Z",
 "fit": 60,
 "why": [
 "Es tu especialidad",
@@ -1234,7 +1427,7 @@
 "cat": "logistica",
 "date": "",
 "until": "",
-"url": "https://www.bumeran.com.pe/empleos/planner-de-logistica-compania-minera-poderosa-s.a.a.-1118715006.html",
+"url": "https://www.empleosmineria.pe/oferta-planner-logistica-minera-poderosa-20291",
 "min": true,
 "tipos": [],
 "est": "titulo",
@@ -1243,7 +1436,7 @@
 "ojo": [],
 "sum": "Funciones Administrar y optimizar el proceso de Reposición Automática (RA), analizando consumos, tendencias y niveles de inventario para generar oportunamente los requerimientos de abastecimiento. Analizar, definir, actualizar y controlar los parámetros de gestión de inventarios (mínimos, máximos, puntos de reorden, stock de seguridad y lead time), de acuerdo con la criticidad de los materiales y el comportamiento de la demanda. Gestionar la catalogación, homologación y mantenimiento del maestro de materiales, asegurando la estandarización, integridad y calidad de la información en los sistemas corporativos. Coordinar con las áreas de Compras, Almacenes, Mantenimiento y Operaciones la…",
 "first": "2026-12-31T16:01:25Z",
-"check": "2026-12-31T16:14:19Z",
+"check": "2026-12-31T22:49:19Z",
 "fit": 57,
 "why": [
 "Es del sector minero",
@@ -1273,7 +1466,7 @@
 "ojo": [],
 "sum": "FUNCIONES: Coordinar las directrices establecidas entre el cliente interno y externo. Supervisar los procesos de trabajo de los diferentes servicios para asegurar una atención adecuada Administrar el uso de recursos de manera efectiva en la operación. Realizar el rooster de personal a cargo, horas extras, días adicionales de trabajo. Coordinar y supervisar el desarrollo de capacitaciones al personal en temas de calidad, seguridad y otros. Supervisar, controlar los eventos especiales y/o montaje de Bufetes que el cliente solicite en la operación Supervisar y controlar el aprovisionamiento de insumos para el cumplimiento de los servicios, en coordinación con la jefatura de almacén. Realizar…",
 "first": "2026-12-31T16:01:25Z",
-"check": "2026-12-31T16:14:19Z",
+"check": "2026-12-31T22:49:19Z",
 "fit": 57,
 "why": [
 "Es del sector minero",
@@ -1356,7 +1549,7 @@
 "ojo": [],
 "sum": "FUNCIONES Proponer y ejecutar actividades y programas de comunicación interna, asegurando el cumplimiento del Plan Anual de Comunicación y Responsabilidad Social. Gestionar la comunicación interna, mediante la elaboración y difusión de boletines informativos, noticias y contenidos de interés a través de los diferentes canales corporativos. Coordinar la comunicación externa y el posicionamiento de marca, gestionando contenidos para medios de comunicación, página web y otros canales institucionales. Monitorear y reportar noticias y publicaciones relacionadas directa o indirectamente con la empresa en medios de comunicación locales y regionales. Coordinar y ejecutar proyectos de…",
 "first": "2026-12-31T16:01:25Z",
-"check": "2026-12-31T16:14:19Z",
+"check": "2026-12-31T22:49:19Z",
 "fit": 54,
 "why": [
 "Es tu especialidad"
@@ -1383,7 +1576,7 @@
 "ojo": [],
 "sum": "Administrador de Obra · Estamos en busca de un profesional dinámico y con experiencia para el puesto de Administrador de Obra en Operadores Mineros del Peru S.A.C. El candidato seleccionado será responsable de gestionar y supervisar las operaciones en el sitio de la mina, asegurando que los proyectos se completen dentro del presupuesto y los plazos establecidos. · REQUERIMIENTO: ADMINISTRADOR DE OBRA REQUISITOS: Título profesional en Administración, Contabilidad o Ingeniería Industrial. Contar con colegiatura y habilitación vigente. Residir en Arequipa Disponibilidad inmediata. EXPERIENCIA PROFESIONAL: Experiencia mínima de 4 años ocupando cargos como Administrador de Obra. Manejo de…",
 "first": "2026-12-31T16:01:25Z",
-"check": "2026-12-31T16:14:19Z",
+"check": "2026-12-31T22:49:19Z",
 "fit": 54,
 "why": [
 "Es del sector minero",
@@ -1461,7 +1654,7 @@
 "ojo": [],
 "sum": "Funciones: Gestionar integralmente proyectos sociales: planificar, diseñar, ejecutar y monitorear, asegurando el cumplimiento de las metas e indicadores de área. Revisar y validar los informes de los proyectos a su cargo, para facilitar el seguimiento de resultados y la toma de decisiones de Gerencia. Gestionar el financiamiento externo para asegurar la sostenibilidad y ejecución de los proyectos sociales. Diseñar y presentar a Gerencia proyectos e iniciativas sociales, considerando las necesidades identificadas en campo y los objetivos estratégicos de la empresa, para contribuir al desarrollo sostenible y fortalecer las relaciones comunitarias. Planificar, coordinar y supervisar la…",
 "first": "2026-12-31T16:01:25Z",
-"check": "2026-12-31T16:14:19Z",
+"check": "2026-12-31T22:49:19Z",
 "fit": 52,
 "why": [
 "Es tu especialidad"
@@ -1570,7 +1763,7 @@
 "ojo": [],
 "sum": "Formación académica Titulado(a) en Administración, Ingeniería Industrial o Economía. Requisitos 3 años de experiencia profesional, con experiencia en el sector minero. Experiencia en planificación y supervisión del abastecimiento de materiales y suministros. Manejo del módulo de Logística del ERP NEXTSOFT. Conocimientos en control de inventarios, stocks y gestión de almacenes. Experiencia en gestión de proveedores y atención de requerimientos de las áreas y proyectos. Conocimientos en procesos de cierre mensual de almacén, reportes e indicadores de gestión. Publicidad Beneficios Remuneración fija por encima del mercado actual. Línea de carrera en una empresa del sector minero. Beneficios de…",
 "first": "2026-12-31T16:01:25Z",
-"check": "2026-12-31T16:14:19Z",
+"check": "2026-12-31T22:49:19Z",
 "fit": 46,
 "why": [
 "Es del sector minero"
@@ -1599,7 +1792,7 @@
 ],
 "sum": "FUNCIONES: Desarrollar, gestionar y coordinar las actividades de los proyectos sociales asignados Analizar y evaluar el progreso de los proyectos Documentar y reportar los avances y resultados de los proyectos Otras funciones afines al cargo BENEFICIOS: Ingreso a planilla de régimen general desde el primer día de trabajo Capacitaciones técnicas constantes para desarrollo profesional Descuentos corporativos Excelente clima laboral. -Requerimientos- Educación mínima: Universitario 3 años de experiencia Idiomas: Quechua Edad: entre 25 y 40 años Licencias de conducir: A-I Disponibilidad de viajar: Si Palabras clave: residente, encargado, supervisor, subgerente, responsable, coordinador, gestor,…",
 "first": "2026-12-31T16:01:25Z",
-"check": "2026-12-31T16:14:19Z",
+"check": "2026-12-31T22:49:19Z",
 "fit": 46,
 "why": [
 "Es tu especialidad"
@@ -1653,7 +1846,7 @@
 ],
 "sum": "Importante empresa se encuentra en la búsqueda de un Ingeniero (a) o Arquitecto (a) CON EXPERIENCIA COMO Especialista Técnico en afectaciones prediales, TITULADO Y COLEGIADO / certificación SBN con experiencia posterior a su titulación (5 años) para Proyecto en HUANCAYO. · Requisitos Título profesional de Ingeniero (Civil, Geógrafo, Agrónomo o Agrícola) o Arquitecto, con colegiatura y habilitación vigente. Experiencia mínima de cinco (5) años a partir de la obtención del título profesional, en Saneamiento físico legal y/o regularización de la propiedad y/o elaboración de diagnostico y/o transferencia de predios para proyectos u obras de infraestructura. Cursos con una duración mínima de 48…",
 "first": "2026-12-31T16:01:25Z",
-"check": "2026-12-31T16:14:19Z",
+"check": "2026-12-31T22:49:19Z",
 "fit": 45,
 "why": [
 "Acepta técnicos o egresados",
@@ -1764,29 +1957,6 @@
 ]
 },
 {
-"id": "bm-1118714960",
-"src": "bumeran",
-"title": "ADMINISTRADOR DE PROYECTO",
-"company": "Empresa confidencial",
-"loc": "Santiago de Surco, Lima",
-"reg": "Lima y Callao",
-"cat": "campamento",
-"date": "2026-12-30T15:29:15Z",
-"until": "",
-"url": "https://www.bumeran.com.pe/empleos/administrador-de-proyecto-1118714960.html",
-"min": false,
-"tipos": [],
-"est": "titulo",
-"exp": 2,
-"pay": "",
-"ojo": [],
-"sum": "FUNCIONES: Llevar un adecuado control de la parte documentaría del proyecto asignado (reportes, facturas, guías de remisión). Realizar las compras de acuerdo con el requerimiento del proyecto en coordinación con el área de logística. Llevar el adecuado control del inventario de los materiales asignados para el proyecto y reportarlo a logística semanalmente. Llevar la caja chica del proyecto con sus respectivos sustentos y realizar la rendición de cuentas a contabilidad. Recepcionar los requerimientos de las diferentes áreas del proyecto y canalizar al área de logística siempre usando la razonabilidad y proporcionalidad. Realizar el adecuado control del consumo de combustible y reportarlo al…",
-"first": "2026-12-31T16:01:25Z",
-"check": "2026-12-31T16:14:19Z",
-"fit": 40,
-"why": []
-},
-{
 "id": "ct-4DBCE609885CFF4961373E686DCF3405",
 "src": "computrabajo",
 "title": "Administrador de obras OXI",
@@ -1808,7 +1978,7 @@
 "ojo": [],
 "sum": "FUNCIONES PRINCIPALES Centralizar la coordinación administrativa con administradores y jefes de obra. Supervisar el cumplimiento de procesos, plazos y entrega de reportes administrativos. Consolidar y verificar tareos, asistencias, planillas y recibos por honorarios. Gestionar y controlar contratos de hospedaje, alimentación, transporte, alquileres y subcontratos. Realizar seguimiento a requerimientos de compra, órdenes de compra y servicios. Consolidar gastos, compromisos y proyecciones económicas de cada proyecto. Coordinar con las áreas de Recursos Humanos, Finanzas, Logística y Tesorería. Realizar seguimiento a rendiciones, inventarios y cierres administrativos de obra. REQUISITOS…",
 "first": "2026-12-31T16:01:25Z",
-"check": "2026-12-31T16:14:19Z",
+"check": "2026-12-31T22:49:19Z",
 "fit": 40,
 "why": []
 },
@@ -1858,7 +2028,7 @@
 ],
 "sum": "Lugar de trabajo: Oxapampa Rubro: Infraestructura eléctrica Líneas de Transmisión y Subestaciones Eléctricas. REQUISITOS ACADÉMICOS: Profesional titulado y colegiado en Ingeniería Civil, Ingeniería Agrícola, Ingeniería Geográfica, Derecho u otras carreras afines a la gestión predial y de servidumbres. Deseable especialización o capacitación en gestión de servidumbres, saneamiento físico-legal de predios, derecho de propiedad, derecho inmobiliario, gestión social y negociación de conflictos. EXPERIENCIA PROFESIONAL: Experiencia mínima de 2 años en gestión de servidumbres, saneamiento físico-legal, liberación de predios y gestión de derechos de vía. Experiencia en proyectos de infraestructura…",
 "first": "2026-12-31T16:01:25Z",
-"check": "2026-12-31T16:14:19Z",
+"check": "2026-12-31T22:49:19Z",
 "fit": 38,
 "why": [
 "Pide negociar acuerdos y convenios",
@@ -1884,7 +2054,7 @@
 "ojo": [],
 "sum": "La empresa ALQUIMODUL, especializada en el sector de la construcción modular. Nos encontramos en la búsqueda de Asistente DE OBRA para CAJAMARCA. REQUISITOS Profesional titulado en Administración, Ingeniería Industrial o afines. Mínimo 2 años de experiencia en el puesto. Experiencia min 1 año en minería. Conocimientos básicos en gestión de Recursos Humanos. Capacidad de comunicación asertiva, resolución de conflictos y toma de decisiones. Disponibilidad de laborar en UM COIMOLACHE - CAJAMARCA. Disponibilidad para laborar en régimen atípico. BENEFICIOS Beneficios de acuerdo a Ley Pagos quincenales. Capacitación y certificación permanente Integración a un grupo humano especializado Línea de…",
 "first": "2026-12-31T16:01:25Z",
-"check": "2026-12-31T16:14:19Z",
+"check": "2026-12-31T22:49:19Z",
 "fit": 34,
 "why": [
 "Pide manejo de conflictos sociales"
