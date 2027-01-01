@@ -1,9 +1,9 @@
 {
-"updated": "2027-01-01T03:58:37Z",
+"updated": "2027-01-01T18:59:41Z",
 "sources": {
 "empleosmineria": {
 "ok": true,
-"n": 15,
+"n": 16,
 "error": null
 },
 "bumeran": {
@@ -13,7 +13,7 @@
 },
 "computrabajo": {
 "ok": true,
-"n": 19,
+"n": 22,
 "error": null
 },
 "linkedin": {
@@ -27,8 +27,8 @@
 "error": null
 }
 },
-"removed": 0,
-"count": 73,
+"removed": 1,
+"count": 76,
 "jobs": [
 {
 "id": "em-17628",
@@ -51,7 +51,7 @@
 ],
 "sum": "Funciones Ejecutar y mantener actualizada la estrategia social para asegurar y mantener la viabilidad social de las actividades de exploración planificadas según el cronograma y presupuesto aprobado. Coordinar la preparación e implementación de actividades para la ejecución del plan estratégico de gestión social de Exploraciones Cu. Gestionar los recursos necesarios para el cumplimiento de los planes y programas de gestión social Exploraciones Cu. Implementar los procedimientos y herramientas necesarias enfocados a la gestión de riesgos y conflictos sociales en la cartera de proyectos de Exploraciones Cu. Coordinar y consensuar la programación del trabajo de campo con los posesionarios y/o…",
 "first": "2026-12-31T16:01:25Z",
-"check": "2027-01-01T03:58:37Z",
+"check": "2027-01-01T18:59:41Z",
 "fit": 91,
 "why": [
 "Es tu especialidad",
@@ -82,7 +82,7 @@
 ],
 "sum": "Funciones Fomentar el relacionamiento efectivo con los grupos de interés del AIS mediante el diálogo permanente y la atención oportuna de reclamos, acuerdos y compromisos asumidos en reuniones o convenios. Implementar y ejecutar los planes y estrategias de Relacionamiento Comunitario para construir, fortalecer y mantener relaciones de confianza con los stakeholders (comuneros, ganaderos, autoridades locales) del área de influencia social. Gestionar los riesgos sociales mediante la identificación, prevención, mitigación y resolución de conflictos, evitando que afecten el desarrollo de las operaciones de la UM Pallca. Monitorear, mapear y analizar los riesgos de implicancia social que puedan…",
 "first": "2026-12-31T15:57:10Z",
-"check": "2027-01-01T03:58:37Z",
+"check": "2027-01-01T18:59:41Z",
 "fit": 88,
 "why": [
 "Es tu especialidad",
@@ -113,7 +113,7 @@
 ],
 "sum": "Funciones Ejecutar los procesos de reclutamiento, selección y seguimiento de trabajadores locales calificados y no calificados. Gestionar las actividades de empleo local de Lagunas Norte. Establecer y mantener relaciones constructivas con las comunidades. Identificar, monitorear y prevenir conflictos sociales. Publicidad",
 "first": "2026-12-31T15:57:10Z",
-"check": "2027-01-01T03:58:37Z",
+"check": "2027-01-01T18:59:41Z",
 "fit": 88,
 "why": [
 "Es tu especialidad",
@@ -142,7 +142,7 @@
 "ojo": [],
 "sum": "Responsabilidades:Desarrollar los procesos de negociación con las comunidades del entorno para la adquisición de tierras de interés para la Unidad.Analizar la realidad político social de las comunidades del entorno.Promover las relaciones con grupos de interés no comunales, tales como gobierno regional, municipios y otros.Elaborar material de comunicación referidos a las actividades que se desarrollan en el área.Supervisar el desarrollo del plan anual de relaciones comunitarias.Supervisar y efectuar el seguimiento del cumplimiento de los compromisos sociales asumidos, mediante convenios con las comunidades a través de los estudios de impacto ambiental aprobados.Supervisar y efectuar el…",
 "first": "2026-12-31T16:01:25Z",
-"check": "2027-01-01T03:58:37Z",
+"check": "2027-01-01T18:59:41Z",
 "fit": 87,
 "why": [
 "Es tu especialidad",
@@ -175,7 +175,7 @@
 ],
 "sum": "Funciones: Implementar el Plan de Relaciones Comunitarias en Chachamudal, Tres Cruces y otras localidades del área de influencia, manteniendo una presencia permanente en campo. Gestionar los acuerdos y autorizaciones para el uso de terrenos superficiales, accesos y fuentes de agua, en coordinación con las áreas de Legal y Exploraciones. Identificar, registrar y atender quejas y reclamos, así como prevenir y gestionar oportunamente potenciales conflictos sociales. Mantener actualizado el mapeo de actores sociales y gestionar las relaciones con las autoridades comunales, la Municipalidad de Quiruvilca, las rondas campesinas y otros grupos de interés. Realizar el seguimiento al cumplimiento de…",
 "first": "2026-12-31T16:01:25Z",
-"check": "2027-01-01T03:58:37Z",
+"check": "2027-01-01T18:59:41Z",
 "fit": 87,
 "why": [
 "Es tu especialidad",
@@ -204,7 +204,7 @@
 "ojo": [],
 "sum": "funciones? Estrategia de inversión social: diseñar y liderar el plan de inversión social, alineado con los objetivos de la operación y las necesidades del área de influencia. Gestión de proyectos sociales: dirigir iniciativas de educación, salud, desarrollo agropecuario, emprendimientos y fortalecimiento institucional. Alianzas estratégicas: generar alianzas público-privadas y gestionar fondos externos para apalancar proyectos de desarrollo. Gestión de proyectos: supervisar presupuestos, ejecución, monitoreo, evaluación, cierre y transferencia de los proyectos sociales. Desarrollo económico local: impulsar la empleabilidad, contratación de mano de obra y fortalecimiento de proveedores y…",
 "first": "2026-12-31T16:01:25Z",
-"check": "2027-01-01T03:58:37Z",
+"check": "2027-01-01T18:59:41Z",
 "fit": 86,
 "why": [
 "Es tu especialidad",
@@ -235,7 +235,7 @@
 "ojo": [],
 "sum": "Funciones Gestionar el relacionamiento con comunidades y grupos de interés. Ejecutar y monitorear programas y proyectos sociales. Mantener actualizado el mapeo de actores y realizar análisis de riesgos sociales. Participar en reuniones, talleres, asambleas y procesos de diálogo y negociación. Monitorear el cumplimiento de compromisos sociales y ambientales. Identificar y gestionar preventivamente posibles riesgos sociales. Beneficios Ingreso a planilla con todos los beneficios de ley. Pertenecer a una sólida empresa del sector minero. Oportunidades de desarrollo profesional y capacitación continua. Excelente clima laboral y una cultura enfocada en la seguridad, la mejora continua y la…",
 "first": "2026-12-31T15:57:10Z",
-"check": "2027-01-01T03:58:37Z",
+"check": "2027-01-01T18:59:41Z",
 "fit": 81,
 "why": [
 "Es tu especialidad",
@@ -264,7 +264,7 @@
 "ojo": [],
 "sum": "Funciones Gestionar y viabilizar los trabajos de perforación en el Proyecto. Gestionar las autorizaciones de uso de terreno superficial para otro de los proyectos. Liderar la gestión de permisos en campo para los proyectos priorizados por el área de Geología. Beneficios Cobertura de traslados desde determinadas ciudades (Lima, Arequipa y Cusco), alojamiento y alimentación al 100%. Publicidad",
 "first": "2026-12-31T16:01:25Z",
-"check": "2027-01-01T03:58:37Z",
+"check": "2027-01-01T18:59:41Z",
 "fit": 81,
 "why": [
 "Es tu especialidad",
@@ -293,7 +293,7 @@
 "ojo": [],
 "sum": "Funciones Asesorar a los colaboradores en la resolución de problemáticas específicas y brindándole un espacio donde expresen lo que pudiese acontecer. Desarrollar niveles de comunicación entre los trabajadores y organización; con la finalidad de difundir los programas, comunicados, servicios y otros que se estén desarrollando. Brindar una atención especializada a los trabajadores y sus familias, mediante la Consejería y Orientación Individualizada. Realizar visitas Domiciliarias a las familias de los colaboradores. Realizar Inspecciones a Campamentos y Comedores con el objetivo de mejorar las condiciones y así poder brindar Calidad de Vida a los trabajadores. Ejecutar el Plan Anual de…",
 "first": "2026-12-31T16:01:25Z",
-"check": "2027-01-01T03:58:37Z",
+"check": "2027-01-01T18:59:41Z",
 "fit": 79,
 "why": [
 "Es tu especialidad",
@@ -325,7 +325,7 @@
 ],
 "sum": "funciones: Definir y ejecutar estrategias de relacionamiento con comunidades, autoridades y otros grupos de interés. Liderar al equipo de gestión social, estableciendo objetivos e indicadores de desempeño. Identificar escenarios de riesgo social y establecer estrategias preventivas que favorezcan la continuidad operativa. Liderar procesos de negociación, espacios de diálogo y seguimiento de acuerdos comunitarios. Impulsar iniciativas de inversión social y desarrollo local, promoviendo alianzas con actores públicos y privados. Supervisar los procesos de participación ciudadana y consulta previa, cuando corresponda. Gestionar el presupuesto del área y evaluar los resultados de las…",
 "first": "2026-12-31T16:01:25Z",
-"check": "2027-01-01T03:58:37Z",
+"check": "2027-01-01T18:59:41Z",
 "fit": 77,
 "why": [
 "Es tu especialidad",
@@ -336,31 +336,31 @@
 ]
 },
 {
-"id": "li-4503276801",
+"id": "li-4505430738",
 "src": "linkedin",
-"title": "Especialista Social - Edificaciones",
-"company": "WSP en Perú",
-"loc": "Lima, Perú",
-"reg": "Lima y Callao",
+"title": "Gestor Social",
+"company": "Elecnor Perú",
+"loc": "Moquegua, Moquegua, Perú",
+"reg": "Moquegua",
 "cat": "comunidad",
-"date": "2026-12-16T12:00:00Z",
+"date": "2026-12-22T12:00:00Z",
 "until": "",
-"url": "https://www.linkedin.com/jobs/view/4503276801/",
+"url": "https://www.linkedin.com/jobs/view/4505430738/",
 "min": false,
 "tipos": [],
-"est": "",
-"exp": 5,
+"est": "flexible",
+"exp": 2,
 "pay": "",
 "ojo": [],
-"sum": "Funciones Del Cargo Supervisar la gestión social del concesionario, incluido el traslado del alumnado a PRT y la relación con APAFA, comunidad educativa, vecinos y municipalidades. Contribuir a la prevención y gestión de conflictos sociales vinculados al proyecto. Verificar el cumplimiento de los compromisos sociales asumidos en el proyecto. Cumplir con las políticas y procedimientos internos del Sistema Integrado de Gestión de Calidad, Medio Ambiente y de Seguridad y Salud en el Trabajo en las actividades que desempeña, entre otros. Antecedentes Profesionales Formación: Licenciatura en Sociología, Antropología, Ciencias de la Comunicación o carreras afines. Experiencia general mínima: 5…",
-"first": "2026-12-31T16:01:25Z",
-"check": "2027-01-01T03:58:37Z",
+"sum": "Funciones principales: • Establecer y mantener canales de comunicación fluidos y transparentes con los actores sociales y grupos de interés. • Informar oportunamente sobre las actividades del proyecto para asegurar una adecuada coordinación y entendimiento comunitario. • Actuar como facilitador en la prevención y resolución de conflictos durante la etapa constructiva, buscando soluciones beneficiosas para ambas partes. • Monitorear las percepciones y expectativas de la comunidad respecto al impacto de las actividades del proyecto, según el Plan de Responsabilidad Social. • Gestionar la información y elaborar informes periódicos y reportes mensuales de relacionamiento comunitario…",
+"first": "2026-12-31T22:49:19Z",
+"check": "2027-01-01T18:59:41Z",
 "fit": 76,
 "why": [
 "Es tu especialidad",
-"Pide negociar acuerdos y convenios",
 "Pide manejo de conflictos sociales",
-"Valora 5 años de experiencia o más"
+"Ya trabajaste en Moquegua",
+"Acepta técnicos o egresados"
 ]
 },
 {
@@ -384,7 +384,7 @@
 ],
 "sum": "Responsabilidades Fomentar y mantener relaciones positivas con las comunidades. Facilitar el diálogo y la comunicación efectiva entre las partes interesadas. Identificar y abordar proactivamente posibles conflictos sociales. Desarrollar e implementar estrategias para la gestión de la comunicación comunitaria. Colaborar con equipos internos para asegurar la alineación de los objetivos. Documentar y reportar el progreso de las iniciativas comunitarias. Requisitos Experiencia comprobada en relaciones comunitarias, gestión de conflictos o áreas afines. Excelentes habilidades de comunicación interpersonal, oral y escrita. Capacidad demostrada para mediar y resolver conflictos de manera efectiva.…",
 "first": "2026-12-31T16:01:25Z",
-"check": "2027-01-01T03:58:37Z",
+"check": "2027-01-01T18:59:41Z",
 "fit": 75,
 "why": [
 "Es tu especialidad",
@@ -415,7 +415,7 @@
 ],
 "sum": "Responsabilidades Fomentar y mantener relaciones positivas con las comunidades. Facilitar el diálogo y la comunicación efectiva entre las partes interesadas. Identificar y abordar proactivamente posibles conflictos sociales. Desarrollar e implementar estrategias para la gestión de la comunicación comunitaria. Colaborar con equipos internos para asegurar la alineación de los objetivos. Documentar y reportar el progreso de las iniciativas comunitarias. Requisitos Experiencia comprobada en relaciones comunitarias, gestión de conflictos o áreas afines. Excelentes habilidades de comunicación interpersonal, oral y escrita. Capacidad demostrada para mediar y resolver conflictos de manera efectiva.…",
 "first": "2026-12-31T16:01:25Z",
-"check": "2027-01-01T03:58:37Z",
+"check": "2027-01-01T18:59:41Z",
 "fit": 75,
 "why": [
 "Es tu especialidad",
@@ -446,7 +446,7 @@
 ],
 "sum": "funciones y/o posiciones similares. Conocimientos en comunicación y relaciones comunitarias, normativas y legislación, gestión de conflictos, evaluación de impacto social y ambiental, responsabilidad social corporativa, desarrollo sostenible, cultura local y derechos indígenas, y participación ciudadana. Manejo de MS. Office nivel intermedio: crear y editar documentos en Word, utilizar fórmulas y gráficos en Excel, y diseñar presentaciones efectivas en PowerPoint. Dominio de idioma quechua (indispensable). Dominio de Idioma Inglés a nivel intermedio (deseable). Dominio de Sistema SAP a nivel intermedio (deseable).",
 "first": "2026-12-31T16:01:25Z",
-"check": "2027-01-01T03:58:37Z",
+"check": "2027-01-01T18:59:41Z",
 "fit": 75,
 "why": [
 "Es tu especialidad",
@@ -477,7 +477,7 @@
 "ojo": [],
 "sum": "funciones y elaboración del roster, asegurando una adecuada cobertura de los servicios. Liderar y administrar al personal a cargo, garantizando el cumplimiento de las funciones y objetivos operativos. Gestionar las quejas y reclamos, consolidando información para identificar oportunidades de mejora e implementar estrategias de solución. Supervisar los procesos de los diferentes servicios, garantizando una atención eficiente y de calidad. Coordinar y supervisar las capacitaciones del personal en temas de calidad, seguridad y otros relacionados con la operación. Supervisar la ejecución de eventos especiales y el montaje de bufetes, de acuerdo con los requerimientos del cliente. Controlar los…",
 "first": "2026-12-31T22:49:19Z",
-"check": "2027-01-01T03:58:37Z",
+"check": "2027-01-01T18:59:41Z",
 "fit": 74,
 "why": [
 "Es del sector minero",
@@ -506,7 +506,7 @@
 "ojo": [],
 "sum": "Estamos en busca de un especialista en Relaciones Comunitarias para incorporarse a nuestro equipo de manera presencial. En esta posición, serás responsable de gestionar y fortalecer los vínculos con la comunidad local, fomentando la colaboración y el compromiso con nuestros proyectos y actividades. Tu rol implicará la planificación y ejecución de eventos comunitarios, la coordinación con organizaciones locales y la gestión de relaciones con diferentes grupos de interés. Además, serás el enlace principal entre la empresa y la comunidad, asegurando una comunicación fluida y efectiva. Se requiere una persona con habilidades de liderazgo, capacidad para organizar eventos y un fuerte sentido de…",
 "first": "2026-12-31T16:01:25Z",
-"check": "2027-01-01T03:58:37Z",
+"check": "2027-01-01T18:59:41Z",
 "fit": 74,
 "why": [
 "Es tu especialidad",
@@ -532,7 +532,7 @@
 "ojo": [],
 "sum": "Funciones: Cumplir y hacer cumplir con todos los lineamientos, procedimientos y políticas del sistema de gestión de seguridad, salud ocupacional y ambiental Administrar las políticas y procedimientos de los procesos a cargo, gestionando su actualización periódica de acuerdo a las necesidades de la organización Gestionar el cumplimiento de acciones referidas a gestión humana (formación, clima, cultura, evaluaciones del personal, retroalimentación, otros), revisando y actualizando periódicamente los perfiles de puesto bajo su responsabilidad de acuerdo con las necesidades actuales y futuras de la compañía Planificar y controlar la ejecución de acciones requeridas para cumplimiento de…",
 "first": "2026-12-31T16:01:25Z",
-"check": "2027-01-01T03:58:37Z",
+"check": "2027-01-01T18:59:41Z",
 "fit": 72,
 "why": [
 "Es del sector minero",
@@ -562,7 +562,7 @@
 ],
 "sum": "Funciones: Responsable del programa de de desarrollo de salud, educación, infraestructuta y medio ambiente Detectar retrasos, riesgos o inactividades en la ejecución de proyectos y levantar alertas oportunamente. Realizar seguimiento a los planes, compromisos y tareas asignadas dentro de la gerencia. Elaboración de reportes estratégicos y documentos de planificación. Facilitar la articulación con otras áreas de HOC para la ejecución de proyectos sociales. Incorporar conocimientos de herramientas de gestión de proyectos y marcos de Desarrollo Sostenible (incluyendo ODS) Monitorear, evaluar y realizar seguimiento al cumplimiento de los convenios pactados con las comunidades. Identificar,…",
 "first": "2026-12-31T16:01:25Z",
-"check": "2027-01-01T03:58:37Z",
+"check": "2027-01-01T18:59:41Z",
 "fit": 72,
 "why": [
 "Es tu especialidad",
@@ -594,7 +594,7 @@
 "ojo": [],
 "sum": "FUNCIONES: Gestionar los procesos administrativos de la unidad minera. Supervisar los servicios de alimentación, alojamiento, transporte y mantenimiento del campamento. Controlar la asistencia, tareos, descansos y documentación del personal. Coordinar el ingreso, permanencia y salida de los trabajadores de la unidad minera. Gestionar los requerimientos de materiales, insumos y servicios de las diferentes áreas. Realizar el seguimiento de presupuestos, gastos, rendiciones y caja chica. Coordinar con proveedores y contratistas el cumplimiento de los servicios asignados. Elaborar reportes e indicadores de gestión administrativa. Coordinar con las diferentes áreas para garantizar la continuidad…",
 "first": "2026-12-31T16:01:25Z",
-"check": "2027-01-01T03:58:37Z",
+"check": "2027-01-01T18:59:41Z",
 "fit": 71,
 "why": [
 "Es del sector minero",
@@ -622,7 +622,7 @@
 "ojo": [],
 "sum": "Responsabilidades: Elaborar y ejecutar el Plan Anual de Relaciones Comunitarias según las líneas de intervención social previamente acordadas con el cliente y las políticas corporativas. Ejecutar y coordinar el plan de comunicación para los grupos de interés, tomando en consideración la promoción de proyectos sociales, atención de consultas y reclamos, afectaciones a comunidades o personas, procesos de negociación, mitigación de conflicto Ejecutar y coordinar el programa de contratación preferente de mano de obra local, incluyendo procesos de convocatoria, definición de grupos sociales involucrados, relevancia de necesidades e importancia de acuerdo a la coordinación con las áreas de…",
 "first": "2026-12-31T16:01:25Z",
-"check": "2027-01-01T03:58:37Z",
+"check": "2027-01-01T18:59:41Z",
 "fit": 71,
 "why": [
 "Es tu especialidad",
@@ -630,36 +630,6 @@
 "Pide negociar acuerdos y convenios",
 "Pide manejo de conflictos sociales",
 "Ya trabajaste en Áncash"
-]
-},
-{
-"id": "bm-1118714813",
-"src": "bumeran",
-"title": "Relacionista Comunitaria",
-"company": "BUENAVENTURA",
-"loc": "Hualgayoc, Cajamarca",
-"reg": "Cajamarca",
-"cat": "comunidad",
-"date": "2026-12-30T14:24:13Z",
-"until": "",
-"url": "https://www.bumeran.com.pe/empleos/relacionista-comunitaria-1118714813.html",
-"min": true,
-"tipos": [],
-"est": "",
-"exp": null,
-"pay": "",
-"ojo": [
-"confirmar"
-],
-"sum": "Responsabilidades Fomentar y mantener relaciones positivas con las comunidades. Facilitar el diálogo y la comunicación efectiva entre las partes interesadas. Identificar y abordar proactivamente posibles conflictos sociales. Desarrollar e implementar estrategias para la gestión de la comunicación comunitaria. Colaborar con equipos internos para asegurar la alineación de los objetivos. Documentar y reportar el progreso de las iniciativas comunitarias. Requisitos Experiencia comprobada en relaciones comunitarias, gestión de conflictos o áreas afines. Excelentes habilidades de comunicación interpersonal, oral y escrita. Capacidad demostrada para mediar y resolver conflictos de manera efectiva.…",
-"first": "2026-12-31T16:01:25Z",
-"check": "2027-01-01T03:58:37Z",
-"fit": 70,
-"why": [
-"Es tu especialidad",
-"Es del sector minero",
-"Pide negociar acuerdos y convenios",
-"Pide manejo de conflictos sociales"
 ]
 },
 {
@@ -683,11 +653,41 @@
 ],
 "sum": "funciones inherentes a su cargo que le asigne sus superior inmediato Requisitos: Titulado o bachiller en Administración, Economía, Sociología, Piscología Social. Mínimo 03 años de experiencia en funciones similares de relacionamiento con comunidades, autoridades y grupos de interés, gestión de programas de empleo local, gestión de proyectos de desarrollo e inversión social, riesgos y conflictos sociales, de preferencia en el sector minero o industrias de gran envergadura.OTRAS CALIFICACIONES: Deseables estudios concluidos de postgrado en Gerencia Social, Gestión de Proyectos Sociales o similares Deseable inglés intermedio Deseable manejo de Office, PowerBi Indispensable contar con licencia…",
 "first": "2026-12-31T16:01:25Z",
-"check": "2027-01-01T03:58:37Z",
+"check": "2027-01-01T18:59:41Z",
 "fit": 70,
 "why": [
 "Es tu especialidad",
 "Es del sector minero",
+"Pide manejo de conflictos sociales"
+]
+},
+{
+"id": "bm-1118714813",
+"src": "bumeran",
+"title": "Relacionista Comunitaria",
+"company": "BUENAVENTURA",
+"loc": "Hualgayoc, Cajamarca",
+"reg": "Cajamarca",
+"cat": "comunidad",
+"date": "2026-12-30T14:24:13Z",
+"until": "",
+"url": "https://www.bumeran.com.pe/empleos/relacionista-comunitaria-1118714813.html",
+"min": true,
+"tipos": [],
+"est": "",
+"exp": null,
+"pay": "",
+"ojo": [
+"confirmar"
+],
+"sum": "Responsabilidades Fomentar y mantener relaciones positivas con las comunidades. Facilitar el diálogo y la comunicación efectiva entre las partes interesadas. Identificar y abordar proactivamente posibles conflictos sociales. Desarrollar e implementar estrategias para la gestión de la comunicación comunitaria. Colaborar con equipos internos para asegurar la alineación de los objetivos. Documentar y reportar el progreso de las iniciativas comunitarias. Requisitos Experiencia comprobada en relaciones comunitarias, gestión de conflictos o áreas afines. Excelentes habilidades de comunicación interpersonal, oral y escrita. Capacidad demostrada para mediar y resolver conflictos de manera efectiva.…",
+"first": "2026-12-31T16:01:25Z",
+"check": "2027-01-01T18:59:41Z",
+"fit": 70,
+"why": [
+"Es tu especialidad",
+"Es del sector minero",
+"Pide negociar acuerdos y convenios",
 "Pide manejo de conflictos sociales"
 ]
 },
@@ -712,7 +712,7 @@
 ],
 "sum": "Responsabilidades Desarrollar e implementar estrategias de comunicación y relacionamiento comunitario. Actuar como enlace principal entre la organización y las comunidades. Organizar y facilitar reuniones, eventos y actividades comunitarias. Identificar y abordar las preocupaciones y necesidades de la comunidad. Fomentar relaciones de confianza y colaboración a largo plazo. Elaborar informes sobre el estado de las relaciones comunitarias. Requisitos Formación en Comunicación, Sociología, Antropología o áreas afines. Experiencia comprobada en gestión de relaciones comunitarias o responsabilidad social. Excelentes habilidades de comunicación oral y escrita. Capacidad para la negociación y…",
 "first": "2026-12-31T16:01:25Z",
-"check": "2027-01-01T03:58:37Z",
+"check": "2027-01-01T18:59:41Z",
 "fit": 70,
 "why": [
 "Es tu especialidad",
@@ -744,7 +744,7 @@
 ],
 "sum": "Funciones: Coordinar la instalación e implementación de campamentos al inicio del proyecto. Planificar y supervisar los servicios de alojamiento, alimentación, limpieza, lavandería y como punto de énfasis en TRANSPORTE Supervisar el cumplimiento de los contratos de servicios, verificando calidad, alcance y condiciones acordadas. Gestionar valorizaciones mensuales y documentación relacionada con los servicios contratados. Coordinar y supervisar actividades de mantenimiento de infraestructura y facilidades del proyecto. Gestionar y ampliar la cartera de proveedores locales para asegurar la continuidad de los servicios. Elaborar reportes e indicadores de gestión, controlando el presupuesto y…",
 "first": "2026-12-31T16:01:25Z",
-"check": "2027-01-01T03:58:37Z",
+"check": "2027-01-01T18:59:41Z",
 "fit": 70,
 "why": [
 "Es del sector minero",
@@ -776,7 +776,7 @@
 ],
 "sum": "Funciones Cumplir con lo establecido en el Reglamento Interno de Trabajo, Reglamento de Seguridad, Reglamento de Tránsito, Normas, Procedimientos y disposiciones dadas por la Empresa. Apoyar en la difusión de las Políticas, Cultura Organizacional, Código de Conducta y Disposiciones establecidas por la Alta Dirección de la Empresa. Asistir en la planificación y ejecución de actividades de relaciones públicas y comunicaciones con la población local, zonas de influencia, sector minero energético y autoridades. Colaborar en la gestión de campañas de fortalecimiento de la imagen institucional manteniendo contacto permanente con medios de comunicación locales. Apoyar en la elaboración de…",
 "first": "2026-12-31T15:57:10Z",
-"check": "2027-01-01T03:58:37Z",
+"check": "2027-01-01T18:59:41Z",
 "fit": 68,
 "why": [
 "Es tu especialidad",
@@ -805,7 +805,7 @@
 "ojo": [],
 "sum": "funciones adicionales que, en materia de su competencia, le sean asignadas de acuerdo con las necesidades del servicio. ¿Qué te ofrecemos? Ingreso a planilla con todos los beneficios de acuerdo a ley. Seguro de accidentes laborales (SCTR). Oportunidad de desarrollo profesional y grato ambiente laboral. Alimentación y hospedaje cubierto Gastos por transporte reintegrado. · ¡Nuestro ADN, nos hace una familia diferente! SODEXO considera la diversidad y la inclusión como prioridades de desarrollo clave, siendo uno de nuestros principales objetivos promover una cultura que acepta diferencias y celebra talentos únicos. ¡Anímate a ser parte de nuestra familia! ¡No te dejes sorprender! Sodexo no…",
 "first": "2026-12-31T22:49:19Z",
-"check": "2027-01-01T03:58:37Z",
+"check": "2027-01-01T18:59:41Z",
 "fit": 68,
 "why": [
 "Es del sector minero",
@@ -834,7 +834,7 @@
 "ojo": [],
 "sum": "¡Se parte de la compañía líder mundial en Servicios de Calidad de Vida- SODEXO! Estamos buscando el mejor talento que pueda asumir el cargo de JEFE DE CAMPAMENTO Operación minera! · ¿Qué Buscamos? - Profesional técnico y/o universitario de Administración hotelera, Administración de Negocios, Ingeniería de Industrias Alimentarias y/o carreras afines. Experiencia mínima de 01 años en la gestión de los servicios de alimentación, hotelería, recreación y lavandería en campamentos mineros y/o hidrocarburos. Conocimientos sólidos en Seguridad, Salud Ocupacional y Medio Ambiente. Disponibilidad para laborar bajo régimen 14x7. · ¿Qué lograras? · Ser responsable de la planificación, organización y…",
 "first": "2026-12-31T16:01:25Z",
-"check": "2027-01-01T03:58:37Z",
+"check": "2027-01-01T18:59:41Z",
 "fit": 68,
 "why": [
 "Es del sector minero",
@@ -861,7 +861,7 @@
 "ojo": [],
 "sum": "FUNCIONES: Supervisar y garantizar el correcto funcionamiento de las instalaciones del campamento. Controlar la asignación de habitaciones y las condiciones de habitabilidad. Supervisar los servicios de limpieza, alimentación y mantenimiento. Coordinar y controlar al personal a cargo. Verificar el cumplimiento de los estándares de calidad, higiene y seguridad. Gestionar los requerimientos y solucionar incidencias relacionadas con los servicios del campamento. Elaborar reportes de gestión y presentar resultados a la jefatura. COMPETENCIAS: Liderazgo y capacidad de organización. Comunicación efectiva. Planificación y resolución de problemas. Trabajo bajo presión. Orientación a resultados.…",
 "first": "2026-12-31T16:01:25Z",
-"check": "2027-01-01T03:58:37Z",
+"check": "2027-01-01T18:59:41Z",
 "fit": 68,
 "why": [
 "Es del sector minero",
@@ -890,39 +890,13 @@
 "ojo": [],
 "sum": "Funciones Participar en la planificación estratégica de las actividades de intervención en campo. Proponer estrategias de relacionamiento comunitario en las zonas de influencia del proyecto. Identificar y gestionar riesgos sociales que puedan impactar la operación. Mantener relaciones de confianza con comunidades, autoridades, líderes locales y demás grupos de interés. Gestionar oportunamente solicitudes, quejas y reclamos para prevenir potenciales conflictos. Recopilar, analizar y sistematizar información de campo para la elaboración de reportes y mapas sociales. Implementar programas sociales y realizar seguimiento a los indicadores asociados. Gestionar compromisos sociales, empleo local…",
 "first": "2026-12-31T16:01:25Z",
-"check": "2027-01-01T03:58:37Z",
+"check": "2027-01-01T18:59:41Z",
 "fit": 68,
 "why": [
 "Es tu especialidad",
 "Pide negociar acuerdos y convenios",
 "Pide manejo de conflictos sociales",
 "Valora 5 años de experiencia o más"
-]
-},
-{
-"id": "li-4505430738",
-"src": "linkedin",
-"title": "Gestor Social",
-"company": "Elecnor Perú",
-"loc": "Moquegua, Moquegua, Perú",
-"reg": "Moquegua",
-"cat": "comunidad",
-"date": "2026-12-22T12:00:00Z",
-"until": "",
-"url": "https://www.linkedin.com/jobs/view/4505430738/",
-"min": false,
-"tipos": [],
-"est": "",
-"exp": null,
-"pay": "",
-"ojo": [],
-"sum": "",
-"first": "2026-12-31T22:49:19Z",
-"check": "2027-01-01T03:58:37Z",
-"fit": 67,
-"why": [
-"Es tu especialidad",
-"Ya trabajaste en Moquegua"
 ]
 },
 {
@@ -946,7 +920,7 @@
 "ojo": [],
 "sum": "Importante empresa del sector Construcción, busca:Analista Social - JR. o SEMISENIOR (03 años de experiencia)Requisito del candidato/a: Tecnico o bachiller. +03 años en gestión, coordinación y ejecución de la gestión social en proyectos lineales durante la etapa de estudios y obra. Experiencia manejando equipos.Experiencia solida en: Diseño y elaboración de Planes de Gestión Social de los Proyectos. Identificación y gestión de los interesados del Proyecto. Elaboración de diagnóstico y lectura de territorio. Relacionamiento comunitario e institucional. Diseño, implementación y seguimiento de Planes de Manejo Ambiental (PMA) para el componente social y Plan de relaciones…",
 "first": "2026-12-31T16:01:25Z",
-"check": "2027-01-01T03:58:37Z",
+"check": "2027-01-01T18:59:41Z",
 "fit": 67,
 "why": [
 "Es tu especialidad",
@@ -972,7 +946,7 @@
 "ojo": [],
 "sum": "funciones Elaborar e implementar el Plan de Gestión Social de la obra. Mantener una comunicación permanente con las comunidades y población del área de influencia del proyecto. Gestionar consultas, reclamos y posibles conflictos sociales relacionados con la ejecución de la obra. Coordinar reuniones informativas y actividades de sensibilización con la población. Promover buenas relaciones entre la empresa, trabajadores y comunidad. Identificar y reportar riesgos sociales que puedan afectar el desarrollo del proyecto. Elaborar informes de gestión social, actas de reuniones y registros de actividades. Coordinar con las autoridades locales y representantes comunitarios.🌟 Competencias que…",
 "first": "2026-12-31T16:01:25Z",
-"check": "2027-01-01T03:58:37Z",
+"check": "2027-01-01T18:59:41Z",
 "fit": 67,
 "why": [
 "Es tu especialidad",
@@ -1002,7 +976,7 @@
 "ojo": [],
 "sum": "En JRC, empresa líder en servicios mineros con presencia en Perú, Canadá y México, nos encontramos en búsqueda de un Relacionista Comunitario.¿Qué necesitas para ser exitoso? Bachiller en Ciencias Sociales, Comunicación Social, Antropología o Carreras afines Experiencia mínima de 03 años en relaciones comunitarias, responsabilidad social en proyectos mineros o de construcción. Manejo de Office a nivel avanzado y Power BI intermedio. Disponibilidad para laborar en régimen 14x7 en Puno.¿Qué ofrecemos? Ingreso a planilla con todos los beneficios de ley. Alimentación y alojamiento cubierto al 100% EPS al 100% para el colaborador y su familiar directa. Oportunidad de desarrollo continuo.En JRC…",
 "first": "2026-12-31T16:01:25Z",
-"check": "2027-01-01T03:58:37Z",
+"check": "2027-01-01T18:59:41Z",
 "fit": 66,
 "why": [
 "Es tu especialidad",
@@ -1028,7 +1002,7 @@
 "ojo": [],
 "sum": "funciones similares. Especialización deseable en Relaciones Comunitarias, Gestión de riesgos, Proyectos Sociales, Prevención de Conflictos Sociales entre otro similares. Conocimientos en comunicación y relaciones comunitarias, normativas y legislación, gestión de conflictos, evaluación de impacto social y ambiental (IGAs), responsabilidad social corporativa, desarrollo sostenible, cultura local y derechos indígenas, y participación ciudadana. Conocimiento en gestión social de proyectos de gran escala (energía, minería o infraestructura), con experiencia específica en plantas fotovoltaicas.Ofrecemos: Salario competitivo según experiencia. Oportunidad de incorporarte a una empresa…",
 "first": "2026-12-31T16:01:25Z",
-"check": "2027-01-01T03:58:37Z",
+"check": "2027-01-01T18:59:41Z",
 "fit": 66,
 "why": [
 "Es tu especialidad",
@@ -1056,7 +1030,7 @@
 "ojo": [],
 "sum": "responsabilidades? Liderar la gestión de acopio de minerales en la zona norte, asegurando el cumplimiento de los objetivos y metas de abastecimiento. Identificar, captar y desarrollar nuevas oportunidades de negocio y proveedores de mineral. Gestionar y fortalecer las relaciones comerciales con proveedores, mineros y operadores de la zona. Negociar condiciones comerciales de compra de mineral, considerando calidad, leyes, volúmenes y rentabilidad. Supervisar y controlar las operaciones de los puntos de acopio bajo su responsabilidad. Realizar seguimiento a la trazabilidad, recepción, pesaje, muestreo y documentación del mineral. Monitorear precios de mercado, condiciones de competencia y…",
 "first": "2026-12-31T16:01:25Z",
-"check": "2027-01-01T03:58:37Z",
+"check": "2027-01-01T18:59:41Z",
 "fit": 65,
 "why": [
 "Es del sector minero",
@@ -1086,7 +1060,7 @@
 "ojo": [],
 "sum": "Funciones: Elaborar y ejecutar el Plan Anual de Relaciones Comunitarias según las líneas de intervención social previamente acordadas con el cliente y las políticas corporativas. Ejecutar y coordinar el plan de comunicación para los grupos de interés, tomando en consideración la promoción de proyectos sociales, atención de consultas y reclamos, afectaciones a comunidades o personas, procesos de negociación, mitigación de conflictos y el canal de comunicación determinado por el cliente. Prevenir y transformar los conflictos sociales generados en el proyecto; a través de la coordinación con la Gerencia del Proyecto y el área de Gestión Social del cliente. Proponer y gestionar convenios y…",
 "first": "2026-12-31T16:01:25Z",
-"check": "2027-01-01T03:58:37Z",
+"check": "2027-01-01T18:59:41Z",
 "fit": 64,
 "why": [
 "Es tu especialidad",
@@ -1113,7 +1087,7 @@
 "ojo": [],
 "sum": "responsabilidades? Realizar el seguimiento y control de la trazabilidad de los minerales desde su recepción hasta su registro en el sistema. Verificar, registrar y mantener actualizada la documentación relacionada con el proceso de acopio. Gestionar la emisión y revisión de facturas, comprobantes de pago y documentación comercial. Brindar atención y orientación a proveedores, asegurando una comunicación oportuna y cordial. Registrar y controlar información de ingresos de mineral, pesajes, liquidaciones y movimientos asociados al proceso. Coordinar con las áreas involucradas para asegurar la continuidad y correcta gestión de las operaciones de acopio. Elaborar reportes de seguimiento y…",
 "first": "2026-12-31T16:01:25Z",
-"check": "2027-01-01T03:58:37Z",
+"check": "2027-01-01T18:59:41Z",
 "fit": 64,
 "why": [
 "Es del sector minero",
@@ -1141,12 +1115,37 @@
 "ojo": [],
 "sum": "Responsabilidades Clave Articulación y Diálogo: Segun su coordinación mantener contacto directo y constante con autoridades locales, comunales y sectoriales en espacios formales e informales. Seguimiento de Acuerdos: Administrar la matriz de compromisos y actas de reunión; fiscalizar plazos y reportar el estado de cumplimiento. Representación en Campo: Participar y facilitar reuniones informativas, talleres y mesas de coordinación técnica. Reportes y Herramientas Office: Elaborar, reportes, matrices, presentaciones y compilacion de informacion.Requisitos Radicar en Cusco ciudad Formación: Bachiller o Titulado en Sociología, Ciencias de la Comunicación, Derecho, Administración o carreras…",
 "first": "2026-12-31T16:01:25Z",
-"check": "2027-01-01T03:58:37Z",
+"check": "2027-01-01T18:59:41Z",
 "fit": 64,
 "why": [
 "Es tu especialidad",
 "Pide negociar acuerdos y convenios",
 "Pide manejo de conflictos sociales"
+]
+},
+{
+"id": "li-4506797225",
+"src": "linkedin",
+"title": "Gestión Social o Relaciones Comunitarias",
+"company": "Pedagógico Cajamarca",
+"loc": "Lima, Perú",
+"reg": "Lima y Callao",
+"cat": "comunidad",
+"date": "2027-01-01T12:00:00Z",
+"until": "",
+"url": "https://www.linkedin.com/jobs/view/4506797225/",
+"min": false,
+"tipos": [],
+"est": "",
+"exp": null,
+"pay": "",
+"ojo": [],
+"sum": "",
+"first": "2027-01-01T18:59:41Z",
+"check": "2027-01-01T18:59:41Z",
+"fit": 62,
+"why": [
+"Es tu especialidad"
 ]
 },
 {
@@ -1170,7 +1169,7 @@
 ],
 "sum": "funciones relacionadas a su puesto de trabajo que le asigne su jefe inmediato. Requirements Bachiller universitario o especialización en Sociología, Antropología, Comunicación, Trabajo Social, Turismo, Administración o carreras afines, con formación o experiencia acreditada en gestión social. 5 años en funciones similares, preferentemente con experiencia en Cusco, turismo u hotelería y articulación con comunidades. 3 años de experiencia en relaciones comunitarias, gestión social o proyectos de desarrollo local Deseable conocimiento en sostenibilidad Conocimiento en prevención y gestión de conflictos Office intermedio Ingles básico deseable Quechua deseable Benefits Lo que ofrecemos: En…",
 "first": "2026-12-31T16:06:51Z",
-"check": "2027-01-01T03:58:37Z",
+"check": "2027-01-01T18:59:41Z",
 "fit": 62,
 "why": [
 "Es tu especialidad",
@@ -1197,7 +1196,7 @@
 "ojo": [],
 "sum": "Funciones: Gestionar integralmente proyectos sociales: planificar, diseñar, ejecutar y monitorear, asegurando el cumplimiento de las metas e indicadores de área. Revisar y validar los informes de los proyectos a su cargo, para facilitar el seguimiento de resultados y la toma de decisiones de Gerencia. Gestionar el financiamiento externo para asegurar la sostenibilidad y ejecución de los proyectos sociales. Diseñar y presentar a Gerencia proyectos e iniciativas sociales, considerando las necesidades identificadas en campo y los objetivos estratégicos de la empresa, para contribuir al desarrollo sostenible y fortalecer las relaciones comunitarias. Planificar, coordinar y supervisar la…",
 "first": "2026-12-31T16:01:25Z",
-"check": "2027-01-01T03:58:37Z",
+"check": "2027-01-01T18:59:41Z",
 "fit": 62,
 "why": [
 "Es tu especialidad"
@@ -1222,7 +1221,7 @@
 "ojo": [],
 "sum": "",
 "first": "2026-12-31T22:49:19Z",
-"check": "2027-01-01T03:58:37Z",
+"check": "2027-01-01T18:59:41Z",
 "fit": 62,
 "why": [
 "Es tu especialidad"
@@ -1247,7 +1246,7 @@
 "ojo": [],
 "sum": "",
 "first": "2026-12-31T22:49:19Z",
-"check": "2027-01-01T03:58:37Z",
+"check": "2027-01-01T18:59:41Z",
 "fit": 62,
 "why": [
 "Es tu especialidad"
@@ -1272,7 +1271,7 @@
 "ojo": [],
 "sum": "Funciones Del Cargo Implementar el Plan de Relacionamiento Comunitario de Tottus Perú y ejecutar los controles alineados al Estándar Corporativo y reportando indicadores y avances al comité de riesgos. Construir y mantener el mapa de actores/grupos de interés y la matriz de priorización de tiendas críticas, definiendo indicadores de gestión y resultado (planes activos, acuerdos cumplidos, tiempos de respuesta, reducción de incidentes). Coordinar con Medioambiente, Marketing/Comunicaciones, Operaciones, Gestión Humana y Legal la gestión integral de reclamos. Liderar el relacionamiento con municipalidades, juntas vecinales y autoridades locales durante los procesos de expansión, remodelación…",
 "first": "2026-12-31T16:01:25Z",
-"check": "2027-01-01T03:58:37Z",
+"check": "2027-01-01T18:59:41Z",
 "fit": 60,
 "why": [
 "Es tu especialidad",
@@ -1298,11 +1297,39 @@
 "ojo": [],
 "sum": "¡ÚNETE A NUESTRO EQUIPO!Somos una empresa líder del sector agroindustrial y nos encontramos en la búsqueda de un(a) COORDINADOR(A) DE COMUNICACIONES Y RESPONSABILIDAD SOCIAL.¿QUÉ BUSCAMOS EN TI? Profesional titulado(a) o bachiller en Ciencias de la Comunicación o carreras afines. Estudios complementarios en herramientas de diseño y edición. Manejo de Microsoft Office a nivel intermedio. Experiencia de 4 a 5 años en posiciones similares, como Coordinador(a) de Responsabilidad Social o Asistente de Comunicación Interna y Responsabilidad Social. Experiencia en gestión de comunicación interna y externa, responsabilidad social y relacionamiento comunitario. Experiencia en gestión de redes…",
 "first": "2026-12-31T16:01:25Z",
-"check": "2027-01-01T03:58:37Z",
+"check": "2027-01-01T18:59:41Z",
 "fit": 59,
 "why": [
 "Es tu especialidad",
 "Ya trabajaste en La Libertad"
+]
+},
+{
+"id": "em-20141",
+"src": "empleosmineria",
+"title": "ADMINISTRADOR(A) DE OBRA",
+"company": "IMCO SERVICIOS S.A.C.",
+"loc": "",
+"reg": "",
+"cat": "campamento",
+"date": "",
+"until": "",
+"url": "https://www.empleosmineria.pe/oferta-administrador-obra-imco-servicios-sac-20141",
+"min": true,
+"tipos": [
+"planilla"
+],
+"est": "titulo",
+"exp": 2,
+"pay": "",
+"ojo": [],
+"sum": "Formación académica Bachiller o titulado en Administración, Contabilidad, Ing. Industrial o carreras a fines. Requisitos Indispensable experiencia mínima de 2 años en el cargo, en proyectos mineros multidisciplinarios. Indispensable conocimiento en gestión de personal con regimen civil. Ms Office nivel intermedio. Habilitado para SOUTHERN (Deseable). Residir en Arequipa, Moquegua, Puno o Tacna (Indispensable). Publicidad Beneficios Ingreso directo a planillas con todos los beneficios de ley. Convenios corporativos. Línea de carrera. Cómo postular Envía tu CV y certificado único laboral a los siguientes medios: 983 948 666 - 920 513 104 o al correo [email protected]",
+"first": "2027-01-01T18:59:41Z",
+"check": "2027-01-01T18:59:41Z",
+"fit": 58,
+"why": [
+"Es del sector minero",
+"Pide negociar acuerdos y convenios"
 ]
 },
 {
@@ -1326,7 +1353,7 @@
 "ojo": [],
 "sum": "AiD INGENIEROS S.A.C. Somos una empresa dedicada a ejecutar Proyectos de Ingenieria Civil, Mecánica y Eléctrica, con más de 500 colaboradores, desarrollando proyectos en diferentes zonas del pais y con presencia en reconocidas unidades mineras a nivel nacional.Se encuentra en la búsqueda de una persona para el puesto de ADMINISTRADOR DE OBRA - PROYECTO EN ICA - MARCONA,Requisitos: Titulado en carreras de formación profesional o técnica en Administración, contabilidad ingeniería Industrial o carreras afines. Tener 03 años a mas de experiencia acreditada en administración de proyectos mineros multidisciplinarios de construcción, montaje mecánico, edificaciones. Experiencia en elaboración de…",
 "first": "2026-12-31T16:01:25Z",
-"check": "2027-01-01T03:58:37Z",
+"check": "2027-01-01T18:59:41Z",
 "fit": 58,
 "why": [
 "Es del sector minero",
@@ -1352,7 +1379,7 @@
 "ojo": [],
 "sum": "responsabilidades? Coordinar y realizar el seguimiento de las actividades relacionadas con el acopio y recepción de minerales. Registrar y mantener actualizada la información de proveedores, lotes y movimientos de mineral. Verificar la documentación relacionada con la compra, recepción y traslado de minerales. Realizar el seguimiento de la trazabilidad del mineral desde su origen hasta su recepción en planta. Coordinar con las áreas involucradas el envío de muestras, resultados de análisis y liquidaciones de mineral. Brindar atención y soporte a proveedores, manteniendo una comunicación oportuna y efectiva. Elaborar reportes de gestión, controles y bases de datos de las operaciones de…",
 "first": "2026-12-31T16:01:25Z",
-"check": "2027-01-01T03:58:37Z",
+"check": "2027-01-01T18:59:41Z",
 "fit": 58,
 "why": [
 "Es del sector minero",
@@ -1379,7 +1406,7 @@
 "ojo": [],
 "sum": "Funciones Administrar y optimizar el proceso de Reposición Automática (RA), analizando consumos, tendencias y niveles de inventario para generar oportunamente los requerimientos de abastecimiento. Analizar, definir, actualizar y controlar los parámetros de gestión de inventarios (mínimos, máximos, puntos de reorden, stock de seguridad y lead time), de acuerdo con la criticidad de los materiales y el comportamiento de la demanda. Gestionar la catalogación, homologación y mantenimiento del maestro de materiales, asegurando la estandarización, integridad y calidad de la información en los sistemas corporativos. Coordinar con las áreas de Compras, Almacenes, Mantenimiento y Operaciones la…",
 "first": "2026-12-31T16:01:25Z",
-"check": "2027-01-01T03:58:37Z",
+"check": "2027-01-01T18:59:41Z",
 "fit": 57,
 "why": [
 "Es del sector minero",
@@ -1409,7 +1436,7 @@
 "ojo": [],
 "sum": "FUNCIONES: Coordinar las directrices establecidas entre el cliente interno y externo. Supervisar los procesos de trabajo de los diferentes servicios para asegurar una atención adecuada Administrar el uso de recursos de manera efectiva en la operación. Realizar el rooster de personal a cargo, horas extras, días adicionales de trabajo. Coordinar y supervisar el desarrollo de capacitaciones al personal en temas de calidad, seguridad y otros. Supervisar, controlar los eventos especiales y/o montaje de Bufetes que el cliente solicite en la operación Supervisar y controlar el aprovisionamiento de insumos para el cumplimiento de los servicios, en coordinación con la jefatura de almacén. Realizar…",
 "first": "2026-12-31T16:01:25Z",
-"check": "2027-01-01T03:58:37Z",
+"check": "2027-01-01T18:59:41Z",
 "fit": 57,
 "why": [
 "Es del sector minero",
@@ -1439,7 +1466,7 @@
 "ojo": [],
 "sum": "funciones afines.. Experiencia general mínima de 5 años en proyectos mineros o empresas contratistas del sector minero. Experiencia en administración de contratos de construcción, obras, servicios especializados o proyectos. Manejo de SAP a nivel intermedio (Módulos de Compras, Contratos o Proyectos). Disponibilidad para laborar bajo esquema 5x2 VALORAMOS ESPECIALMENTE Conocimientos en gestión de contratos bajo enfoque PMI. Especialización en Cadena de Suministro, Procura o Gestión Contractual. Manejo de Power BI. Experiencia en valorizaciones, gestión de cambios y cierre contractual. Experiencia trabajando con contratistas de construcción minera. FUNCIONES: Liderar procesos de selección y…",
 "first": "2026-12-31T16:01:25Z",
-"check": "2027-01-01T03:58:37Z",
+"check": "2027-01-01T18:59:41Z",
 "fit": 56,
 "why": [
 "Es del sector minero",
@@ -1465,7 +1492,7 @@
 "ojo": [],
 "sum": "ANALISTA DE RESPONSABILIDAD SOCIAL EMPRESARIAL - ZONA SURRequisitos: Profesional de las carreras de Psicología, Trabajo Social, Ciencias de la comunicacion y/o Sociologia Contar con 3 años de experiencia en el área de responsabilidad social en empresas de construcción. Contar con experiencia en ejecución de proyectos, programas o talleres de RSE Disponibilidad para laborar de Lunes a Viernes Disponibilidad para realizar visitas a proyectos a nivel nacional“Usted autoriza el uso de sus datos para verificaciones laborales y otros propios del proceso de Reclutamiento y Selección, de conformidad a lo establecido en la Ley N° 29733 – Ley de Protección de Datos Personales y su Reglamento D.S.…",
 "first": "2026-12-31T16:01:25Z",
-"check": "2027-01-01T03:58:37Z",
+"check": "2027-01-01T18:59:41Z",
 "fit": 54,
 "why": [
 "Es tu especialidad"
@@ -1492,7 +1519,7 @@
 "ojo": [],
 "sum": "FUNCIONES Proponer y ejecutar actividades y programas de comunicación interna, asegurando el cumplimiento del Plan Anual de Comunicación y Responsabilidad Social. Gestionar la comunicación interna, mediante la elaboración y difusión de boletines informativos, noticias y contenidos de interés a través de los diferentes canales corporativos. Coordinar la comunicación externa y el posicionamiento de marca, gestionando contenidos para medios de comunicación, página web y otros canales institucionales. Monitorear y reportar noticias y publicaciones relacionadas directa o indirectamente con la empresa en medios de comunicación locales y regionales. Coordinar y ejecutar proyectos de…",
 "first": "2026-12-31T16:01:25Z",
-"check": "2027-01-01T03:58:37Z",
+"check": "2027-01-01T18:59:41Z",
 "fit": 54,
 "why": [
 "Es tu especialidad"
@@ -1519,7 +1546,7 @@
 "ojo": [],
 "sum": "Administrador de Obra · Estamos en busca de un profesional dinámico y con experiencia para el puesto de Administrador de Obra en Operadores Mineros del Peru S.A.C. El candidato seleccionado será responsable de gestionar y supervisar las operaciones en el sitio de la mina, asegurando que los proyectos se completen dentro del presupuesto y los plazos establecidos. · REQUERIMIENTO: ADMINISTRADOR DE OBRA REQUISITOS: Título profesional en Administración, Contabilidad o Ingeniería Industrial. Contar con colegiatura y habilitación vigente. Residir en Arequipa Disponibilidad inmediata. EXPERIENCIA PROFESIONAL: Experiencia mínima de 4 años ocupando cargos como Administrador de Obra. Manejo de…",
 "first": "2026-12-31T16:01:25Z",
-"check": "2027-01-01T03:58:37Z",
+"check": "2027-01-01T18:59:41Z",
 "fit": 54,
 "why": [
 "Es del sector minero",
@@ -1547,7 +1574,7 @@
 "ojo": [],
 "sum": "funciones del cargo se tienen: Relacionarse con autoridades locales, regionales y nacionales para la elaboración y ejecución de proyectos de desarrollo humano integral. Gestionar con instituciones nacionales e internacionales la obtención de fondos para la realización de proyectos de desarrollo humano integral en la región. Gestionar y coordinar con los profesores y miembros de las facultades de la universidad para la realización de proyectos de desarrollo humano integral. Proponer y elaborar indicadores de desarrollo humano integral de la región. Difundir los indicadores de desarrollo humano integral seleccionados periódicamente. Comunicación y coordinación con las autoridades locales y…",
 "first": "2026-12-31T16:01:25Z",
-"check": "2027-01-01T03:58:37Z",
+"check": "2027-01-01T18:59:41Z",
 "fit": 54,
 "why": [
 "Es tu especialidad"
@@ -1572,7 +1599,7 @@
 "ojo": [],
 "sum": "Constructora Inarco Perú se encuentra en búsqueda de un Administrador de Obra para integrarse a nuestro equipo de trabajo.Formación: Técnico o Bachiller en Administración, Ingeniería Industrial o carreras afines. Experiencia mínima de 3 años como Administrador de Obra en empresas constructoras.Función General: Administrar integralmente los recursos de la obra asignada (materiales, mano de obra, equipos, servicios generales y almacenes), asegurando el cumplimiento de los objetivos operativos, legales, laborales y financieros desde el inicio hasta el cierre del proyecto.Conocimientos técnicos: Legislación laboral vigente y relaciones laborales. Conocimientos contables y financieros Manejo de…",
 "first": "2026-12-31T16:01:25Z",
-"check": "2027-01-01T03:58:37Z",
+"check": "2027-01-01T18:59:41Z",
 "fit": 53,
 "why": [
 "Acepta técnicos o egresados"
@@ -1599,7 +1626,7 @@
 "ojo": [],
 "sum": "¡SODEXO busca ser parte de la familia del mejor experto/experta en el cargo de ASISTENTE DE RECREACION! · Si, tu ADN está compuesto por: 100% espíritu de servicio 100% espíritu de progreso 100% espíritu de equipo · ¡Esta es tu oportunidad! · ¿Qué buscamos? · Conocimiento en organización de actividades recreativas y/o eventos. Deseable conocimiento en manejo de gimnasios e instalaciones deportivas. Disponibilidad para trabajar bajo régimen de 14x7. Orientación al cliente / resultado. · ¿Qué lograrás? · Apoyar al responsable en la administración de las instalaciones deportivas. Apoyar en la organización de actividades recreativas y eventos. Asistir en la elaboración y confección de publicidad…",
 "first": "2027-01-01T03:58:37Z",
-"check": "2027-01-01T03:58:37Z",
+"check": "2027-01-01T18:59:41Z",
 "fit": 53,
 "why": [
 "Es del sector minero",
@@ -1625,7 +1652,7 @@
 "ojo": [],
 "sum": "Funciones: Gestionar integralmente proyectos sociales: planificar, diseñar, ejecutar y monitorear, asegurando el cumplimiento de las metas e indicadores de área. Revisar y validar los informes de los proyectos a su cargo, para facilitar el seguimiento de resultados y la toma de decisiones de Gerencia. Gestionar el financiamiento externo para asegurar la sostenibilidad y ejecución de los proyectos sociales. Diseñar y presentar a Gerencia proyectos e iniciativas sociales, considerando las necesidades identificadas en campo y los objetivos estratégicos de la empresa, para contribuir al desarrollo sostenible y fortalecer las relaciones comunitarias. Planificar, coordinar y supervisar la…",
 "first": "2026-12-31T16:01:25Z",
-"check": "2027-01-01T03:58:37Z",
+"check": "2027-01-01T18:59:41Z",
 "fit": 52,
 "why": [
 "Es tu especialidad"
@@ -1652,10 +1679,37 @@
 "ojo": [],
 "sum": "FUNCIONES: Proponer e implementar estrategias para la contratación y retención del personal. Controlar los procesos de ingreso y afiliación del personal a la unidad minera. Administrar los contratos laborales y gestionar oportunamente sus renovaciones. Elaborar y mantener actualizado el cuadro de control de nivelaciones, bonos, promociones. Supervisar el cumplimiento de las normas laborales por parte de las empresas contratistas. Gestionar y atender oportunamente los requerimientos de las diferentes áreas y del personal. Participar en reuniones de coordinación con jefaturas, comités y organizaciones sindicales.REQUISITOS: Profesional de las carreras de Administración, Contabilidad o…",
 "first": "2026-12-31T16:01:25Z",
-"check": "2027-01-01T03:58:37Z",
+"check": "2027-01-01T18:59:41Z",
 "fit": 52,
 "why": [
 "Es del sector minero"
+]
+},
+{
+"id": "ct-DC3BAE5C4822E6F061373E686DCF3405",
+"src": "computrabajo",
+"title": "Supervisor de Comedor 14x7 en UM Cerro Lindo en Chincha c/experiencia en concesionaria y Campamento",
+"company": "Sodexo Perú S.A.C.",
+"loc": "Chincha Alta, Ica",
+"reg": "Ica",
+"cat": "campamento",
+"date": "2026-12-16T12:00:00Z",
+"until": "",
+"url": "https://pe.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-supervisor-de-comedor-14x7-en-um-cerro-lindo-en-chincha-cexperiencia-en-concesionaria-y-campamento-cerro-lindo-en-chincha-alta-DC3BAE5C4822E6F061373E686DCF3405",
+"min": false,
+"tipos": [
+"planilla"
+],
+"est": "",
+"exp": 2,
+"pay": "",
+"ojo": [],
+"sum": "funciones adicionales que, en materia de su competencia, le sean asignadas acorde a necesidad ¿Qué te ofrecemos? Ingreso a Planilla desde el primer día de labores Alimentación, habitabilidad y transporte cubierta al 100% Beneficios de Ley. Ambiente laboral seguro. Capacitación y oportunidades de desarrollo. ¡Nuestro ADN, nos hace una familia diferente! SODEXO considera la diversidad y la inclusión como prioridades de desarrollo clave, siendo uno de nuestros principales objetivos promover una cultura que acepta diferencias y celebra talentos únicos. En Sodexo impulsamos espacios laborales respetuosos donde el talento puede pertenecer, actuar con propósito y crecer a su manera. Promovemos una…",
+"first": "2027-01-01T18:59:41Z",
+"check": "2027-01-01T18:59:41Z",
+"fit": 51,
+"why": [
+"Incluye manejo de campamento"
 ]
 },
 {
@@ -1679,7 +1733,7 @@
 "ojo": [],
 "sum": "Funciones: Gestionar los comentarios y observaciones recibidos del cliente, a la información producida en el proyecto. Ingresar y actualizar información en el SIC/IFS todos los aspectos requeridos para la planeación y ejecución del proyecto, de acuerdo con los lineamientos del director del proyecto manejo de caja menor . Registrar en el sistema, y respaldar en el servidor del proyecto, todas las comunicaciones, enviadas y recibidas, producidas durante la ejecución del proyecto. Registrar en el sistema, y respaldar en el servidor del proyecto, toda la información técnica recibida, requerida para la ejecución del proyecto. Gestionar la copia maestra, correspondiente a la información producida…",
 "first": "2026-12-31T16:01:25Z",
-"check": "2027-01-01T03:58:37Z",
+"check": "2027-01-01T18:59:41Z",
 "fit": 49,
 "why": [
 "Ya trabajaste en La Libertad",
@@ -1707,7 +1761,7 @@
 ],
 "sum": "Responsabilidades Supervisar la implementación de programas y políticas de gestión social. Coordinar con diversas partes interesadas para asegurar el cumplimiento de los objetivos sociales. Evaluar el impacto de las iniciativas sociales y proponer mejoras. Gestionar recursos asignados a proyectos de gestión social. Elaborar informes sobre el progreso y los resultados de las actividades de gestión social. Requisitos Formación académica en áreas como Trabajo Social, Sociología, Administración Pública o campos afines. Experiencia demostrable en gestión de programas sociales o desarrollo comunitario. Conocimiento de marcos regulatorios y políticas sociales. Habilidades de liderazgo,…",
 "first": "2026-12-31T16:01:25Z",
-"check": "2027-01-01T03:58:37Z",
+"check": "2027-01-01T18:59:41Z",
 "fit": 48,
 "why": [
 "Es tu especialidad"
@@ -1734,7 +1788,7 @@
 "ojo": [],
 "sum": "Formación académica Titulado(a) en Administración, Ingeniería Industrial o Economía. Requisitos 3 años de experiencia profesional, con experiencia en el sector minero. Experiencia en planificación y supervisión del abastecimiento de materiales y suministros. Manejo del módulo de Logística del ERP NEXTSOFT. Conocimientos en control de inventarios, stocks y gestión de almacenes. Experiencia en gestión de proveedores y atención de requerimientos de las áreas y proyectos. Conocimientos en procesos de cierre mensual de almacén, reportes e indicadores de gestión. Publicidad Beneficios Remuneración fija por encima del mercado actual. Línea de carrera en una empresa del sector minero. Beneficios de…",
 "first": "2026-12-31T16:01:25Z",
-"check": "2027-01-01T03:58:37Z",
+"check": "2027-01-01T18:59:41Z",
 "fit": 46,
 "why": [
 "Es del sector minero"
@@ -1763,7 +1817,7 @@
 ],
 "sum": "FUNCIONES: Desarrollar, gestionar y coordinar las actividades de los proyectos sociales asignados Analizar y evaluar el progreso de los proyectos Documentar y reportar los avances y resultados de los proyectos Otras funciones afines al cargo BENEFICIOS: Ingreso a planilla de régimen general desde el primer día de trabajo Capacitaciones técnicas constantes para desarrollo profesional Descuentos corporativos Excelente clima laboral. -Requerimientos- Educación mínima: Universitario 3 años de experiencia Idiomas: Quechua Edad: entre 25 y 40 años Licencias de conducir: A-I Disponibilidad de viajar: Si Palabras clave: residente, encargado, supervisor, subgerente, responsable, coordinador, gestor,…",
 "first": "2026-12-31T16:01:25Z",
-"check": "2027-01-01T03:58:37Z",
+"check": "2027-01-01T18:59:41Z",
 "fit": 46,
 "why": [
 "Es tu especialidad"
@@ -1790,7 +1844,7 @@
 "ojo": [],
 "sum": "Funciones Principales: Gestionar y supervisar las actividades administrativas del proyecto. Coordinar los requerimientos administrativos y logísticos necesarios para el desarrollo de la obra. Gestionar y controlar la documentación del personal asignado al proyecto. Realizar seguimiento a los procesos de contratación, ingreso y permanencia del personal en obra. Coordinar los requerimientos de materiales, equipos, servicios y suministros. Gestionar las solicitudes de compra y realizar seguimiento a los proveedores. Llevar el control de gastos administrativos y documentación de sustento. Coordinar con las áreas de Recursos Humanos, Logística, Contabilidad y Proyectos. Supervisar el control de…",
 "first": "2026-12-31T16:01:25Z",
-"check": "2027-01-01T03:58:37Z",
+"check": "2027-01-01T18:59:41Z",
 "fit": 45,
 "why": [
 "Ya trabajaste en Áncash"
@@ -1817,7 +1871,7 @@
 ],
 "sum": "Importante empresa se encuentra en la búsqueda de un Ingeniero (a) o Arquitecto (a) CON EXPERIENCIA COMO Especialista Técnico en afectaciones prediales, TITULADO Y COLEGIADO / certificación SBN con experiencia posterior a su titulación (5 años) para Proyecto en HUANCAYO. · Requisitos Título profesional de Ingeniero (Civil, Geógrafo, Agrónomo o Agrícola) o Arquitecto, con colegiatura y habilitación vigente. Experiencia mínima de cinco (5) años a partir de la obtención del título profesional, en Saneamiento físico legal y/o regularización de la propiedad y/o elaboración de diagnostico y/o transferencia de predios para proyectos u obras de infraestructura. Cursos con una duración mínima de 48…",
 "first": "2026-12-31T16:01:25Z",
-"check": "2027-01-01T03:58:37Z",
+"check": "2027-01-01T18:59:41Z",
 "fit": 45,
 "why": [
 "Acepta técnicos o egresados",
@@ -1843,7 +1897,7 @@
 "ojo": [],
 "sum": "Funciones: Asegurar el cumplimiento de los contratos y niveles de servicio (SLA) de los proveedores. Gestionar y supervisar en campo la calidad de los servicios de alimentación, transporte, lavandería, hotelería y todo lo que implique el control de los servicios de la obra. Coordinar contingencias logísticas por clima, accesos o proveedores. Manejar indicadores de quejas, tiempos de atención y desvíos de presupuesto. Gestionar los recursos materiales, alimenticios y logísticos, asegurando su disponibilidad y uso adecuado. Velar por el cumplimiento de las normas de seguridad, higiene y convivencia. Elaborar reportes diarios y semanales sobre actividades, incidencias y necesidades. Realizar…",
 "first": "2026-12-31T16:01:25Z",
-"check": "2027-01-01T03:58:37Z",
+"check": "2027-01-01T18:59:41Z",
 "fit": 45,
 "why": [
 "Incluye manejo de campamento",
@@ -1869,7 +1923,7 @@
 "ojo": [],
 "sum": "Funciones principales: Administrar y controlar los contratos del proyecto de obra. Gestionar valorizaciones, adicionales, deductivos y ampliaciones de plazo. Controlar el cumplimiento contractual de subcontratistas y proveedores. Elaborar informes contractuales y reportes técnicos. Coordinar con las áreas de obra, supervisión y administración. Supervisar el control documental contractual del proyecto. Identificar riesgos contractuales y proponer medidas preventivas. Asegurar el cumplimiento de los procedimientos contractuales establecidos.Requisitos: Ingeniero Civil titulado, colegiado y habilitado. (Indispensable) Experiencia mínima de 06 años, computados desde la colegiatura. Experiencia…",
 "first": "2026-12-31T16:01:25Z",
-"check": "2027-01-01T03:58:37Z",
+"check": "2027-01-01T18:59:41Z",
 "fit": 44,
 "why": [
 "Valora 6 años de experiencia o más"
@@ -1896,7 +1950,7 @@
 "ojo": [],
 "sum": "En Grupo Echeverría Izquierdo desarrollamos proyectos de gran escala y complejidad, participando activamente en los sectores de construcción, minería, energía e industria, con un firme compromiso con la seguridad, calidad, innovación y cuidado del medio ambiente.Nuestra trayectoria y experiencia nos permiten acompañar a nuestros clientes en el desarrollo de soluciones integrales, respaldados por equipos de profesionales y trabajadores comprometidos con la excelencia y el cumplimiento de nuestros objetivos.Creemos que las personas son fundamentales para alcanzar grandes resultados. Por eso, buscamos incorporar talento que quiera asumir nuevos desafíos, aportar su experiencia y continuar…",
 "first": "2026-12-31T16:01:25Z",
-"check": "2027-01-01T03:58:37Z",
+"check": "2027-01-01T18:59:41Z",
 "fit": 43,
 "why": [
 "Incluye manejo de campamento"
@@ -1921,7 +1975,7 @@
 "ojo": [],
 "sum": "funciones Administrar y supervisar los recursos administrativos de la obra, garantizando su adecuado funcionamiento. Gestionar los procesos de contratación, ingreso y control documentario del personal. Coordinar con las áreas de logística y almacén el abastecimiento oportuno de materiales, equipos e insumos. Controlar los gastos administrativos, caja chica, rendiciones y liquidaciones. Supervisar el registro de asistencia, tareos, permisos, vacaciones y documentación del personal. Gestionar pagos a proveedores, servicios y personal, de acuerdo con los procedimientos establecidos. Elaborar reportes administrativos y controlar los presupuestos asignados a la obra. Mantener actualizado el…",
 "first": "2026-12-31T16:01:25Z",
-"check": "2027-01-01T03:58:37Z",
+"check": "2027-01-01T18:59:41Z",
 "fit": 42,
 "why": [
 "Incluye manejo de presupuesto"
@@ -1946,7 +2000,32 @@
 "ojo": [],
 "sum": "FUNCIONES: Llevar un adecuado control de la parte documentaría del proyecto asignado (reportes, facturas, guías de remisión). Realizar las compras de acuerdo con el requerimiento del proyecto en coordinación con el área de logística. Llevar el adecuado control del inventario de los materiales asignados para el proyecto y reportarlo a logística semanalmente. Llevar la caja chica del proyecto con sus respectivos sustentos y realizar la rendición de cuentas a contabilidad. Recepcionar los requerimientos de las diferentes áreas del proyecto y canalizar al área de logística siempre usando la razonabilidad y proporcionalidad. Realizar el adecuado control del consumo de combustible y reportarlo al…",
 "first": "2027-01-01T03:58:37Z",
-"check": "2027-01-01T03:58:37Z",
+"check": "2027-01-01T18:59:41Z",
+"fit": 40,
+"why": []
+},
+{
+"id": "ct-1DCA83E5C438E31461373E686DCF3405",
+"src": "computrabajo",
+"title": "Administrador(a) de Proyecto",
+"company": "INGENIERÍA MANTENIMIENTO CONSTRUCCIÓN Y SERVICIOS S.A.C.",
+"loc": "Arequipa, Arequipa",
+"reg": "Arequipa",
+"cat": "campamento",
+"date": "2026-12-24T12:00:00Z",
+"until": "",
+"url": "https://pe.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-administradora-de-proyecto-southern-en-arequipa-1DCA83E5C438E31461373E686DCF3405",
+"min": false,
+"tipos": [
+"planilla"
+],
+"est": "titulo",
+"exp": 3,
+"pay": "",
+"ojo": [],
+"sum": "Funciones: Elaborar y aplicar políticas y procedimientos administrativos del Proyecto. Elaborar, presentar y controlar el Flujo presupuestario del Proyecto. Gestionar y verificar todos los contratos que soporten a la operación. Gestionar compras varias para el Proyecto, coordinando con las áreas correspondientes. Elaborar requerimientos del personal y seguimiento de reclutamiento y selección. Encargado de la habilitación del personal para Proyecto. Encargado de elaborar el tareo del personal en proyecto. Gestión de caja chica y elaboración de rendición respectiva. Gestión y coordinación con proveedores de servicios para proyectos. · SI CUMPLES CON EL PERFIL SOLICITADO, ADJUNTA TU CV…",
+"first": "2027-01-01T18:59:41Z",
+"check": "2027-01-01T18:59:41Z",
 "fit": 40,
 "why": []
 },
@@ -1972,7 +2051,7 @@
 "ojo": [],
 "sum": "FUNCIONES PRINCIPALES Centralizar la coordinación administrativa con administradores y jefes de obra. Supervisar el cumplimiento de procesos, plazos y entrega de reportes administrativos. Consolidar y verificar tareos, asistencias, planillas y recibos por honorarios. Gestionar y controlar contratos de hospedaje, alimentación, transporte, alquileres y subcontratos. Realizar seguimiento a requerimientos de compra, órdenes de compra y servicios. Consolidar gastos, compromisos y proyecciones económicas de cada proyecto. Coordinar con las áreas de Recursos Humanos, Finanzas, Logística y Tesorería. Realizar seguimiento a rendiciones, inventarios y cierres administrativos de obra. REQUISITOS…",
 "first": "2026-12-31T16:01:25Z",
-"check": "2027-01-01T03:58:37Z",
+"check": "2027-01-01T18:59:41Z",
 "fit": 40,
 "why": []
 },
@@ -1997,7 +2076,7 @@
 "ojo": [],
 "sum": "Empresa del rubro de construcción, se encuentra en la búsqueda del siguiente profesional:ADMINISTRADOR DE OBRA - LIMARequisitos: Bachiller o titulado en Administración, Ingeniería, Contabilidad o afines. 03 a 05 años de experiencia en empresas de construcción (edificaciones) o mineras. 02 a 03 años de experiencia en el mismo puesto. Los cargo a considerar son: Administrador de obra, Administrador, Coordinador o Responsable de Administración en obra. Experiencia en constratos NEC. Residir en Puno (deseable) Disponibilidad inmediata.Se brinda: Sueldo acorde al mercado en Planilla. Viáticos",
 "first": "2026-12-31T16:01:25Z",
-"check": "2027-01-01T03:58:37Z",
+"check": "2027-01-01T18:59:41Z",
 "fit": 40,
 "why": []
 },
@@ -2022,7 +2101,7 @@
 ],
 "sum": "Lugar de trabajo: Oxapampa Rubro: Infraestructura eléctrica Líneas de Transmisión y Subestaciones Eléctricas. REQUISITOS ACADÉMICOS: Profesional titulado y colegiado en Ingeniería Civil, Ingeniería Agrícola, Ingeniería Geográfica, Derecho u otras carreras afines a la gestión predial y de servidumbres. Deseable especialización o capacitación en gestión de servidumbres, saneamiento físico-legal de predios, derecho de propiedad, derecho inmobiliario, gestión social y negociación de conflictos. EXPERIENCIA PROFESIONAL: Experiencia mínima de 2 años en gestión de servidumbres, saneamiento físico-legal, liberación de predios y gestión de derechos de vía. Experiencia en proyectos de infraestructura…",
 "first": "2026-12-31T16:01:25Z",
-"check": "2027-01-01T03:58:37Z",
+"check": "2027-01-01T18:59:41Z",
 "fit": 38,
 "why": [
 "Pide negociar acuerdos y convenios",
@@ -2048,7 +2127,7 @@
 "ojo": [],
 "sum": "La empresa ALQUIMODUL, especializada en el sector de la construcción modular. Nos encontramos en la búsqueda de Asistente DE OBRA para CAJAMARCA. REQUISITOS Profesional titulado en Administración, Ingeniería Industrial o afines. Mínimo 2 años de experiencia en el puesto. Experiencia min 1 año en minería. Conocimientos básicos en gestión de Recursos Humanos. Capacidad de comunicación asertiva, resolución de conflictos y toma de decisiones. Disponibilidad de laborar en UM COIMOLACHE - CAJAMARCA. Disponibilidad para laborar en régimen atípico. BENEFICIOS Beneficios de acuerdo a Ley Pagos quincenales. Capacitación y certificación permanente Integración a un grupo humano especializado Línea de…",
 "first": "2026-12-31T16:01:25Z",
-"check": "2027-01-01T03:58:37Z",
+"check": "2027-01-01T18:59:41Z",
 "fit": 34,
 "why": [
 "Pide manejo de conflictos sociales"
@@ -2075,7 +2154,7 @@
 "ojo": [],
 "sum": "Funciones: Análisis y revisión de documentación técnico legal que permita suscribir contratos de adquisición de predios. Verificación de riesgos legales y propuestas de solución. Revisión y consolidado de la carpeta legal (físico y digitalizado) de cada site con los documentos respectivos Gestionar con pobladores y Entidades con la finalidad de obtener documentación requerida. Enviar cartas de impulso o celeridad a las diferentes Entidades (SUNARP, SBN, Gob. Regionales, DRA entre otros) asimismo documentar los casos fortuitos y fuerza mayor. Seleccionar y acopiar documentos probatorios para pago a los contratistas, verificando que el contenido de la documentación esté completo y sea la…",
 "first": "2026-12-31T16:01:25Z",
-"check": "2027-01-01T03:58:37Z",
+"check": "2027-01-01T18:59:41Z",
 "fit": 32,
 "why": []
 }
